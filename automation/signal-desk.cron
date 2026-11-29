@@ -1,0 +1,13 @@
+# Signal desk. Times are UTC. The report repo on the server is $HOME/TradeReport.
+# Put OPENROUTER_API_KEY and SIGNAL_MODELS in $HOME/.config/trade-reports.env.
+# The Python loader reads that file; cron itself does not need to source it.
+
+# Daily report, after the 00:00 UTC crypto close and after the 17:00 New York gold halt.
+# 00:20 UTC is 19:20 EST or 20:20 EDT, so the New York date is still that session.
+20 0 * * * cd "$HOME/TradeReport" && ./automation/daily_reports.sh
+
+# Catch-up if generate inside daily_reports.sh failed. Idempotent: a stored signal is not sent again.
+0 6 * * * cd "$HOME/TradeReport" && .venv/bin/python -m signal_desk generate >> automation/signal-desk.log 2>&1
+
+# Mark to market. This does not call a model.
+*/30 * * * * cd "$HOME/TradeReport" && .venv/bin/python -m signal_desk track >> automation/signal-desk.log 2>&1

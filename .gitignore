@@ -1,0 +1,5 @@
+signal_desk/data/
+signal_desk.env
+__pycache__/
+*.pyc
+.venv/

@@ -22,6 +22,9 @@ set +a
 export TRADINGAGENTS_OUTPUT_LANGUAGE=English
 export TRADINGAGENTS_NO_UPDATE_CHECK=1
 
+# Run at 00:20 UTC. At that instant America/New_York is still the previous
+# evening, which is the session whose daily bar has just closed.
+# The signal desk runs after this script publishes the markdown. See AGENTS.md.
 if [ -n "${1:-}" ]; then
   DATE="$1"
 else
@@ -100,12 +103,19 @@ if ! .venv/bin/python build_reports.py; then
 fi
 
 git add -A
-git reset -q -- .venv automation/daily.log automation/daily.lock || true
+git reset -q -- .venv automation/daily.log automation/daily.lock signal_desk/data signal_desk.env || true
 if git diff --cached --quiet; then
   echo "nothing new to commit"
 else
   git commit -m "Add reports for $DATE"
   git push origin HEAD
+fi
+
+if [ "${SIGNAL_DESK_DISABLE:-}" != "1" ]; then
+  echo "---- signal_desk generate ----"
+  if ! "$REPO/.venv/bin/python" -m signal_desk generate; then
+    echo "FAILED signal_desk generate"
+  fi
 fi
 
 echo "done fail=$fail"
