@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GC=F · Gold futures — Monday, 30 November 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --paper: #f4f0e6;
+  --card: #fffdf8;
+  --ink: #1c1915;
+  --muted: #6d655c;
+  --line: #e3d9c8;
+  --accent: #8d5a16;
+  --accent-soft: #f3e4cc;
+  --warn: #8d2f24;
+  --warn-soft: #f8e4df;
+  --good: #1d6b45;
+  --good-soft: #e3f2e9;
+  --mixed: #3e5c4e;
+  --mixed-soft: #e4eee8;
+  --shadow: 0 16px 40px rgba(58, 42, 18, 0.06);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(141, 90, 22, 0.08), transparent 50%),
+    var(--paper);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  font-size: 16.5px;
+  line-height: 1.65;
+}
+body.lang-fa {
+  font-family: Vazirmatn, "Segoe UI", Tahoma, sans-serif;
+  font-size: 17px;
+  line-height: 1.95;
+}
+body.kind-btc {
+  --accent: #c2410c;
+  --accent-soft: #fde6d8;
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(194, 65, 12, 0.08), transparent 50%),
+    var(--paper);
+}
+body.kind-xrp {
+  --accent: #0e7490;
+  --accent-soft: #d7eef3;
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(14, 116, 144, 0.08), transparent 50%),
+    var(--paper);
+}
+a { color: var(--accent); }
+.wrap { width: min(920px, calc(100% - 32px)); margin: 0 auto; }
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0 8px;
+}
+.brand {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+.lang { display: flex; gap: 6px; }
+.lang a {
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: transparent;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+.lang a.on { background: var(--ink); color: #fffdf8; border-color: var(--ink); }
+.hero { padding: 12px 0 8px; }
+.kicker {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 14px;
+}
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 650;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.15;
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+body.lang-fa h1, body.lang-fa h2, body.lang-fa h3, body.lang-fa h4 {
+  font-family: Vazirmatn, Tahoma, sans-serif;
+  letter-spacing: 0;
+}
+.sub { margin: 8px 0 0; color: var(--muted); }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.badge.warn { background: var(--warn-soft); color: var(--warn); }
+.badge.good { background: var(--good-soft); color: var(--good); }
+.badge.mixed { background: var(--mixed-soft); color: var(--mixed); }
+.badge.neutral { background: #eeeae3; color: #4d463f; }
+.badge small { font-weight: 500; opacity: 0.8; }
+.toc {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 0;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+}
+.section { scroll-margin-top: 72px; }
+.toc a {
+  flex: 0 0 auto;
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+.section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 22px 22px 8px;
+  margin: 0 0 16px;
+}
+.section h2 { margin: 0 0 8px; font-size: 28px; line-height: 1.3; }
+.section h3 { margin: 1.3em 0 0.4em; font-size: 22px; line-height: 1.35; }
+.section h4 { margin: 1.1em 0 0.3em; font-size: 18px; }
+.section p { margin: 0.7em 0; }
+.section ul, .section ol { margin: 0.6em 0 0.8em; padding-inline-start: 1.3em; }
+.section li { margin: 0.28em 0; }
+.section hr { border: 0; border-top: 1px solid var(--line); margin: 1.2em 0; }
+blockquote {
+  margin: 1em 0;
+  padding: 10px 14px;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 12px 12px 0;
+}
+body.lang-fa blockquote { border-radius: 12px 0 0 12px; }
+code {
+  font-family: "IBM Plex Mono", Consolas, monospace;
+  font-size: 0.86em;
+  background: #f3ecdf;
+  padding: 0.05em 0.35em;
+  border-radius: 5px;
+}
+.formula {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  text-align: center;
+  background: #f7f3ea;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.table-wrap { overflow-x: auto; margin: 0.8em 0 1em; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.55; }
+th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; vertical-align: top; }
+th { font-size: 12.5px; color: var(--muted); font-weight: 650; }
+footer {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 8px 0 36px;
+}
+@media print {
+  body { background: white; }
+  .toc, .lang { display: none; }
+  .section { box-shadow: none; break-inside: avoid; }
+}
+
+</style>
+</head>
+<body class="lang-en kind-gold">
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">Trade Desk</div>
+    <nav class="lang">
+      <a class="on" href="report.html">English</a>
+      <a class="" href="report-fa.html">فارسی</a>
+    </nav>
+  </div>
+  <header class="hero">
+    <p class="kicker">GC=F · Gold Dec 26, COMEX</p>
+    <h1>Gold futures</h1>
+    <p class="sub">Monday, 30 November 2026</p>
+    <div class="badges"><span class="badge warn">Underweight · کم‌وزن <small>Rating</small></span><span class="badge warn">Sell · فروش <small>Trader action</small></span><span class="badge mixed">Mixed · مختلط 4.7/10 <small>Sentiment</small></span></div>
+  </header>
+  <nav class="toc"><a href="#final">Final decision</a><a href="#trader">Trader plan</a><a href="#plan">Investment plan</a><a href="#market">Market</a><a href="#news">News and macro</a><a href="#sentiment">Sentiment</a><a href="#fundamentals">Fundamentals</a></nav>
+  <section class="section" id="final"><h2>Final decision</h2><p><strong>Rating</strong>: Underweight</p>
+<p><strong>Executive Summary</strong>: For GC=F (Gold Feb 27, CMX), reduce excess long exposure rather than liquidate or initiate a short; use roughly 50% of standard risk-adjusted allocation as a reference, subject to stricter portfolio loss and margin limits, not a mandatory target. Trim in liquid trading if exposure is excessive; if already modest or uninvested, do not force a sale or add merely to meet that reference. Reassess GC=F over the next several active sessions around $3,700 and the refreshed 10-day EMA, with $3,515.40 and $3,425.20 as downside review levels rather than automatic execution prices. Before execution, verify the current GC=F quote, contract mapping, liquidity, multiplier, margin, expiration, roll arrangements and refreshed volatility; these details are missing or unverified.</p>
+<p><strong>Investment Thesis</strong>: The case for reducing GC=F exposure wins, but only moderately. The analysts' repeated SELL language describes partial reductions, which maps to Underweight on the supplied rating scale—not Sell, which would imply exit or avoidance. The supplied GC=F close of $3,659.70 is below the 10-day EMA of $3,684.64, 50-day SMA of $4,033.89 and 200-day SMA of $4,409.24. RSI of 38.40 remains below 50, and MACD remains below its signal line. These observations support the aggressive analyst's argument that waiting for another breakdown leaves excess long risk exposed, although these correlated technical measures should not be counted as independent confirmations.</p>
+<p>The neutral analyst's counterargument limits the size of the reduction: GC=F rebounded from $3,515.40, RSI improved from 29.16, and MACD became less negative. That is evidence of stabilization, not a confirmed reversal. The unusually low-volume, narrow November 30 session provides little confirmation in either direction; it does not prove renewed selling or durable demand. This combination favors retaining affordable exposure rather than a blanket liquidation or fresh short.</p>
+<p>The conservative analyst's leverage warning determines implementation. The supplied GC=F ATR of $108.10 indicates substantial ordinary movement, and half a standard allocation may still exceed an account's loss budget or margin capacity. Portfolio holdings, cash and risk limits are not provided, so no exact contract count is supportable. Size remaining GC=F exposure using a verified multiplier and refreshed volatility-aware loss distance, maintain a margin buffer, and allow for gaps exceeding planned stop losses. Do not force trades solely to reach a generic allocation if existing exposure is already modest and tolerable.</p>
+<p>Reported firm yields and a stronger dollar add caution but are not decisive: nominal yields do not establish real rates, and volatility-driven safe-haven demand is only a possible offset. Mixed, low-confidence sentiment and unavailable social data provide no reliable directional confirmation. The reported December 9 Fed date and extreme odds require verification before informing GC=F sizing. All supplied prices and indicators are historical references, not independently verified live observations.</p>
+<p>The GC=F reduction case would weaken after two active-session closes above approximately $3,700 and the updated 10-day EMA, supported by stronger participation and improving momentum; that would justify considering a gradual rebuild toward 75% of standard risk-adjusted exposure if account limits permit. Broader repair should be assessed against refreshed versions of the supplied $3,839.83 middle band and $4,033.89 50-day average before restoring standard exposure. Renewed GC=F weakness below $3,515.40 with deteriorating momentum would support reducing toward 25% of standard, while a sustained break below the reported $3,425.20 low would warrant reviewing closure of remaining tactical longs. These are conditional review triggers, not guaranteed support, stops or fill prices.</p>
+<p><strong>Price Target</strong>: not provided</p>
+<p><strong>Time Horizon</strong>: Tactical; reassess over the next several active sessions</p></section><section class="section" id="trader"><h2>Trader plan</h2><p><strong>Action</strong>: Sell</p>
+<p><strong>Reasoning</strong>: The research plan favors Underweight: GC=F remains below its 10-day EMA (3684.64), 50-day SMA (4033.89), and 200-day SMA (4409.24), while MACD remains below its signal line and RSI is below 50. The modest recovery from the November 20 close of 3515.40 is not confirmed by the unusually thin November 30 session, so trim excess long exposure rather than open a short; the plan's approximate 3700 decision zone is a review reference, not a precise order level.</p>
+<p><strong>Entry Price</strong>: not provided</p>
+<p><strong>Stop Loss</strong>: 3425.2</p>
+<p><strong>Position Sizing</strong>: Target long exposure at approximately 50% of standard risk-adjusted allocation: trim toward that level if above it; if already below it or uninvested, do not add. Review remaining tactical long exposure for closure on a sustained break below 3425.20; verify current quote, contract details, and refreshed ATR before execution.</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong></p></section><section class="section" id="plan"><h2>Investment plan</h2><p><strong>Recommendation</strong>: Underweight</p>
+<p><strong>Rationale</strong>: For GC=F (Gold Feb 27, CMX), the bear case wins, but not decisively enough to justify exiting all exposure. The supplied $3,659.70 close is below the 10-day, 50-day and 200-day averages; RSI remains below 50 and MACD below its signal line. The rebound and improving momentum support the bull's stabilization argument, but unusually thin latest-session volume undermines confirmation. Both sides rely on correlated price indicators, so these should not be counted as independent evidence. Reported elevated Treasury yields and a firmer dollar add caution, although nominal yields alone do not establish the real-rate backdrop. The bull correctly notes that trends can turn, but a possible macro surprise and safe-haven demand are not demonstrated catalysts. Missing demand data are uncertainty, not bearish proof. The balance favors reduced long exposure rather than an aggressive short or a complete exit. All figures are supplied historical references, not independently verified live observations; contract-specific quotes and the reported Fed date need verification.</p>
+<p><strong>Strategic Actions</strong>: Target GC=F long exposure at approximately 50% of the portfolio manager's standard risk-adjusted allocation. If above that level, trim toward it in liquid trading; if already below it or uninvested, do not add simply to meet the target. Do not initiate a short solely from this debate. Before execution, verify the GC=F contract mapping, current quote, liquidity, multiplier, margin requirements, expiration and roll arrangements; these details are missing or unverified. Treat $3,700 as an approximate decision zone, not a precise order level. Consider restoring exposure toward 75% of standard only after two active-session closes above that zone and the updated 10-day EMA, with stronger participation and improving momentum; assess further trend repair around the supplied $3,839.83 middle band and $4,033.89 50-day average before returning to standard size, updating those indicators first. A renewed decline below the supplied November 20 close of $3,515.40 accompanied by worsening momentum warrants reducing toward 25% of standard; a sustained break below the reported $3,425.20 low warrants closing the remaining tactical long. These are review triggers, not guaranteed support or fill prices. Size contracts using the portfolio's loss budget, verified multiplier and a volatility-aware stop distance; the supplied ATR of about $108 warns against tight stops and must be refreshed. Maintain a margin buffer, avoid increasing leverage ahead of the reported Fed event until its date is verified, and recognize that gaps can exceed planned stop losses.</p></section><section class="section" id="market"><h2>Market</h2><h3>GC=F — Technical market report</h3>
+<p><strong>As of 2026-11-30</strong></p>
+<h3>Indicator selection</h3>
+<p>The selected set is <strong>eight complementary indicators</strong> for assessing trend, momentum, volatility, and trade risk in GC=F:</p>
+<ul><li><code>close_10_ema</code> — tracks short-term direction and nearby trend changes.</li><li><code>close_50_sma</code> — gives a medium-term trend reference.</li><li><code>close_200_sma</code> — provides the slower, strategic trend filter.</li><li><code>macd</code> — gauges momentum and whether bearish pressure is strengthening or easing.</li><li><code>rsi</code> — provides a separate momentum measure and helps contextualize oversold readings.</li><li><code>boll_ub</code> and <code>boll_lb</code> — together show the recent volatility envelope; interpreted as a pair, they are more useful than either boundary alone.</li><li><code>atr</code> — informs position sizing and stop distance in a volatile market.</li></ul>
+<p><strong>Snapshot source:</strong> The verified snapshot is the source of truth for the exact latest price and indicator values below.</p>
+<h3>Trend and momentum</h3>
+<p>GC=F’s latest verified close was <strong>3659.70</strong> on November 30. The broader trend picture remains bearish: price is below the <strong>10 EMA (3684.64)</strong>, <strong>50 SMA (4033.89)</strong>, and <strong>200 SMA (4409.24)</strong>. The 50 and 200 SMAs are also lower in the late-November readings than at the start of November, consistent with a declining medium- and long-term trend.</p>
+<p>The recent closes show substantial selling pressure through November: GC=F closed at <strong>4114.50 on November 9</strong>, <strong>3515.40 on November 20</strong>, and <strong>3535.80 on November 25</strong>. It subsequently closed at <strong>3639.60 on November 27</strong> and <strong>3659.70 on November 30</strong>. That is a modest recovery from the November 20 close, but the latest close remains below the key moving averages and does not, by itself, establish a trend reversal.</p>
+<p>Momentum is still negative, though there are early signs of easing pressure. Verified <strong>MACD is -135.662</strong>, below its signal line at <strong>-119.688</strong>, with a <strong>-15.973 histogram</strong>: bearish momentum is still in force. However, the MACD reading has become less negative from <strong>-144.883 on November 25</strong> to <strong>-135.662 on November 30</strong>. Treat that as a possible deceleration in selling—not a confirmed bullish crossover.</p>
+<p><strong>RSI is 38.40</strong>: weak and below the neutral 50 area, but above the conventional oversold threshold of 30. It rose from <strong>29.16 on November 25</strong>, which is consistent with some recovery in momentum. RSI alone does not confirm a durable reversal, especially while price remains below the moving averages.</p>
+<h3>Volatility and price context</h3>
+<p>The verified Bollinger readings are <strong>4232.35 for the upper band</strong>, <strong>3839.83 for the middle band</strong>, and <strong>3447.31 for the lower band</strong>. GC=F is below the middle band, which supports the bearish near-term reading. It is above the lower band, so the latest close is not itself a lower-band reading; band position alone should not be used as a buy signal.</p>
+<p><strong>ATR is 108.10</strong>, indicating that ordinary price movement has recently been sizable in dollar terms. This argues for cautious position sizing and for allowing more room than a very tight stop would permit. Stops and position size should reflect each trader’s risk limits; ATR is a volatility guide, not a forecast.</p>
+<p>A notable data-quality caveat for the latest session: November 30’s verified range was only <strong>3650.20–3661.40</strong>, with volume of <strong>536</strong>, far below the volume reported for the preceding sessions in the supplied data. That unusually small range and low volume make the November 30 close a weak basis for inferring a strong change in market participation; the apparent stabilization needs confirmation in fuller, more active trading.</p>
+<h3>Actionable framing</h3>
+<ul><li><strong>Bearish trend-following bias:</strong> The close below the 10-, 50-, and 200-day averages, together with MACD below its signal line, favors caution about treating the recent rebound as a new uptrend.</li><li><strong>For a long setup:</strong> A more convincing improvement would require follow-through in active trading, a move back above the 10 EMA, and improving momentum. The 50 SMA is a materially higher trend reference; a short-term move toward it would not by itself prove that the larger downtrend has ended.</li><li><strong>For a short setup:</strong> Avoid chasing a decline solely because the trend is bearish. RSI has recovered from an oversold reading, and MACD has become less negative; a pause or rebound remains possible. Watch whether price can sustain a recovery or instead resumes weakness.</li><li><strong>Risk management:</strong> ATR around 108 underscores the risk of ordinary adverse swings. Size positions accordingly, and avoid placing a stop so close that routine volatility could dominate the trade decision.</li></ul>
+<p>This is a technical snapshot, not a prediction. The overall evidence is <strong>bearish, with a tentative short-term easing in downside momentum that is not yet confirmed</strong>.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Area</th><th style="text-align:start">Verified evidence</th><th style="text-align:start">Trading implication</th></tr></thead><tbody><tr><td style="text-align:start">Latest session</td><td style="text-align:start">Close <strong>3659.70</strong>; range <strong>3650.20–3661.40</strong>; volume <strong>536</strong></td><td style="text-align:start">Unusually narrow, low-volume session; confirmation is needed</td></tr><tr><td style="text-align:start">Trend</td><td style="text-align:start">Close below 10 EMA <strong>3684.64</strong>, 50 SMA <strong>4033.89</strong>, and 200 SMA <strong>4409.24</strong></td><td style="text-align:start">Trend filter remains bearish</td></tr><tr><td style="text-align:start">MACD</td><td style="text-align:start"><strong>-135.662</strong>, signal <strong>-119.688</strong>, histogram <strong>-15.973</strong></td><td style="text-align:start">Bearish momentum persists; less-negative recent MACD is not a confirmed reversal</td></tr><tr><td style="text-align:start">RSI</td><td style="text-align:start"><strong>38.40</strong>, after <strong>29.16</strong> on Nov. 25</td><td style="text-align:start">Weak momentum, with a recovery from an oversold reading</td></tr><tr><td style="text-align:start">Bollinger Bands</td><td style="text-align:start">Lower <strong>3447.31</strong>, middle <strong>3839.83</strong>, upper <strong>4232.35</strong></td><td style="text-align:start">Price is below the middle band but above the lower band</td></tr><tr><td style="text-align:start">Volatility</td><td style="text-align:start">ATR <strong>108.10</strong></td><td style="text-align:start">Use volatility-aware sizing and stop placement</td></tr><tr><td style="text-align:start">Overall read</td><td style="text-align:start">Downtrend remains intact; recent rebound has limited confirmation</td><td style="text-align:start">Cautious stance; look for follow-through before treating recovery as a trend change</td></tr></tbody></table></div></section><section class="section" id="news"><h2>News and macro</h2><h3>GC=F — Weekly macro and market report</h3>
+<p><strong>As of November 30, 2026 | Review period: November 23–30</strong></p>
+<h3>Executive view</h3>
+<p><strong>GC=F is under pressure from a difficult mix for gold:</strong> a three-month futures decline, a widely cited <strong>$3,700/oz technical barrier</strong>, and elevated U.S. Treasury yields. The counterweight is a more unsettled market backdrop: the VIX remains elevated, and the yield curve has flattened substantially since September. The main near-term catalyst is the <strong>December 9 Fed decision</strong>—but the prediction-market result for that meeting is unusually stark and deserves independent verification before being treated as a reliable base case.</p>
+<p>For traders, the clearest evidence-based approach is to watch whether GC=F can regain and hold the $3,700 area, rather than assume that a sharp multi-month decline alone signals a bottom. A sustained break above it would improve the technical picture; rejection there alongside firm yields would reinforce downside risk.</p>
+<h3>Gold-specific news and price context</h3>
+<ul><li>Gold futures were reported to have <strong>fallen for a third consecutive month in November</strong>, settling at <strong>$3,637.70/oz</strong>, down 0.1% on the session. The same report identifies <strong>$3,700/oz as a significant psychological and technical resistance level</strong>.</li><li>A separate November 30 report described December gold futures opening at $3,684.10 and trading near $3,678 early in the day. These are different reporting snapshots and contract references; they should not be read as a single synchronized quote for every GC=F contract.</li><li>Recent commentary presents the December 9 Fed meeting as a potential turning point, but the news feed does not establish a confirmed catalyst or a change in the gold trend.</li><li>The GC=F news feed also included gold-investment marketing and unrelated miner/company coverage. Those items are not strong evidence of changes in underlying bullion demand.</li></ul>
+<p><strong>Trading implication:</strong> The cited $3,700 level is a practical reference, not a guarantee of resistance. A close and follow-through above it would be more constructive than an intraday test; repeated failure below it would leave the reported downtrend intact.</p>
+<h3>Macro backdrop</h3>
+<h4>Rates and inflation</h4>
+<ul><li>The 10-year Treasury yield was <strong>4.94% on November 27</strong>, compared with 4.85% on November 25 and 4.92% on November 23. Over the broader reported window it was little changed from 4.91% on November 2, but recent daily moves have kept yields high.</li><li>The effective federal funds rate was <strong>3.88% in October</strong>, up from 3.75% in September. This series is monthly and does not provide a November reading.</li><li>The latest CPI observation available in the returned data was <strong>October</strong>. The index rose from 332.568 in June to 337.476 in October, a <strong>1.48% increase over four months</strong>. That is not a year-over-year inflation rate; the tool result does not provide a current year-over-year figure.</li></ul>
+<p><strong>Implication for GC=F:</strong> Higher yields increase the opportunity cost of holding non-yielding gold. The available data therefore offer no clear yield-based tailwind, while the recent rise in CPI supports watching for renewed inflation concerns. However, these CPI data are lagged and insufficient by themselves to conclude that inflation is accelerating on a year-over-year basis.</p>
+<h4>Yield curve and risk sentiment</h4>
+<ul><li>The 10-year minus 2-year Treasury spread was <strong>+0.19 percentage points on November 30</strong>, down from +0.40 on September 1. It remained positive, but the flattening is notable.</li><li>The VIX was <strong>23.81 on November 27</strong>, up from 21.15 on November 2. It had spiked to 35.89 on November 20 before easing.</li></ul>
+<p><strong>Implication for GC=F:</strong> A still-positive but narrowing spread does not, on its own, establish an imminent recession. Elevated volatility may support safe-haven interest, but it has not prevented gold’s reported multi-month decline. The market appears to be weighing risk aversion against the headwind from high yields.</p>
+<h3>Fed expectations and event risk</h3>
+<p>Polymarket data returned for the December 9 meeting showed:</p>
+<ul><li><strong>95%</strong> probability of a 25-basis-point rate increase;</li><li><strong>2%</strong> probability of no change;</li><li><strong>0.15%</strong> probability of a 25-basis-point cut.</li></ul>
+<p>These figures are strikingly one-sided. They are live market-implied odds, not official Fed guidance or a guaranteed outcome. The result does not identify the economic rationale, and it differs sharply from a conventional expectation of a routine meeting; traders should verify the contract wording, underlying market, and current pricing before using it to size positions.</p>
+<p>If a hike is genuinely the market’s base case, it could support the dollar and yields, weighing on GC=F unless gold is simultaneously receiving strong safe-haven demand. Conversely, a no-hike outcome or a less hawkish Fed message could prompt a sharp reversal in rates expectations and help gold—especially if GC=F is already stabilizing near support.</p>
+<p>No open Polymarket markets matched the broad geopolitical-risk query, so this report cannot quantify a current prediction-market probability for geopolitical escalation.</p>
+<h3>Broader news and limitations</h3>
+<p>The supplied global-news results for the week were dominated by company, technology, and retail stories, with little directly useful macroeconomic reporting. The instrument-specific feed included a report of the U.S. dollar rising against the Canadian dollar as Treasury yields rose, consistent with a yield-supported dollar narrative, but this is not a broad dollar-index reading. The available news does not substantiate a new geopolitical or central-bank catalyst for gold beyond the upcoming Fed decision.</p>
+<h3>Actionable watchpoints for GC=F</h3>
+<ol><li><strong>Treat $3,700 as a decision zone, not a forecast.</strong> A sustained move above the cited resistance would improve the near-term setup; another rejection would leave the weak trend unresolved.</li><li><strong>Track yields and the dollar alongside price.</strong> If Treasury yields firm and the dollar strengthens while GC=F fails at resistance, the macro backdrop would remain unfavorable. If yields ease and GC=F holds support, the risk of a relief rebound increases.</li><li><strong>Plan for December 9 event volatility.</strong> Because the prediction-market odds are unusually extreme, avoid relying on them alone. Compare them with official Fed communications and other rate-pricing sources before the meeting.</li><li><strong>Do not equate volatility with a gold signal.</strong> The VIX is elevated, but gold has still fallen for three reported months. Safe-haven demand needs confirmation in GC=F price action.</li><li><strong>Mind contract and timestamp differences.</strong> The reported $3,637.70 settlement and early-session $3,678 quote come from separate reports and may reference different timing or contracts; confirm the exact GC=F contract and live quote before setting levels.</li></ol>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Key factor</th><th style="text-align:start">Latest evidence available</th><th style="text-align:start">Relevance to GC=F</th><th style="text-align:start">Trading watchpoint</th></tr></thead><tbody><tr><td style="text-align:start">Gold trend and resistance</td><td style="text-align:start">November futures reported down for a third month; settlement $3,637.70; $3,700 cited as resistance</td><td style="text-align:start">Weak trend, with a clear near-term reference level</td><td style="text-align:start">Look for sustained reclaim of $3,700 or another rejection</td></tr><tr><td style="text-align:start">10-year Treasury yield</td><td style="text-align:start">4.94% on Nov. 27; recent range includes 4.85%–5.15%</td><td style="text-align:start">High yields are generally a headwind to non-yielding gold</td><td style="text-align:start">Watch whether yields rise or ease around the Fed meeting</td></tr><tr><td style="text-align:start">CPI</td><td style="text-align:start">October index 337.476; up 1.48% from June</td><td style="text-align:start">Inflation context matters, but the reported change is not YoY inflation</td><td style="text-align:start">Use newer inflation data before drawing a trend conclusion</td></tr><tr><td style="text-align:start">Fed funds rate</td><td style="text-align:start">3.88% in October, versus 3.75% in September</td><td style="text-align:start">Policy path can shift yields and the dollar</td><td style="text-align:start">October is the latest observation returned; verify subsequent data</td></tr><tr><td style="text-align:start">December Fed market odds</td><td style="text-align:start">Polymarket: 95% for a 25-bp hike</td><td style="text-align:start">A genuine hike expectation could pressure gold; pricing is unusually one-sided</td><td style="text-align:start">Independently verify contract and current rate pricing</td></tr><tr><td style="text-align:start">Yield curve</td><td style="text-align:start">10y–2y spread +0.19 pp on Nov. 30, down from +0.40 in September</td><td style="text-align:start">Flattening may reflect changing growth or rate expectations</td><td style="text-align:start">Treat as context, not a standalone recession signal</td></tr><tr><td style="text-align:start">Volatility</td><td style="text-align:start">VIX 23.81 on Nov. 27; peaked at 35.89 on Nov. 20</td><td style="text-align:start">Supports uncertainty, but does not guarantee gold strength</td><td style="text-align:start">Confirm safe-haven demand in GC=F itself</td></tr><tr><td style="text-align:start">Geopolitical prediction markets</td><td style="text-align:start">No matching open market returned</td><td style="text-align:start">No quantified event-risk signal available from this tool</td><td style="text-align:start">Monitor direct news flow; do not infer a probability</td></tr></tbody></table></div></section><section class="section" id="sentiment"><h2>Sentiment</h2><p><strong>Overall Sentiment:</strong> <strong>Mixed</strong> (Score: 4.7/10) <strong>Confidence:</strong> Low</p>
+<h3>GC=F sentiment report — 2026-11-23 to 2026-11-30</h3>
+<h4>1. Source-by-source breakdown</h4>
+<p><strong>News headlines (Yahoo Finance feed): mixed, with a bearish trend backdrop and a few tentative recovery/buy-the-dip signals.</strong> The feed contains 20 headlines, although many concern miners, unrelated commodities, or broad market items rather than GC=F directly. The most directly relevant negative signals are the Wall Street Journal headline that gold futures fell for a third straight month in November, settled 0.1% lower at $3,637.70 per troy ounce, and faced $3,700 as a significant psychological and technical barrier; and 24/7 Wall St.'s description of gold as one of 2026's worst-performing major assets. The latter also reports a CNBC trader's contrary buy case, with the Fed's December 9 decision presented as a test of that thesis. Yahoo Personal Finance reports a weekly gain but says GC=F December futures were moving lower that morning, at $3,678 as of 7:14 a.m. ET, after opening at $3,684.10. These headline figures are explicitly about December futures; they should not be treated as a verified quote for the resolved GC=F instrument (Gold Feb 27, CMX). GuruFocus frames a three-month slide as approaching a possible turning point, but supplies no specific evidence in the headline. A report of rising Treasury yields and a firmer U.S. dollar is a possible macro headwind in context, but that item is not a direct GC=F analysis. Gold IRA promotion and miner-company stories are not strong evidence of near-term GC=F positioning.</p>
+<p><strong>StockTwits: unavailable.</strong> The feed returned an HTTPError, so there are no message counts, user-tag ratios, or post examples to assess. No retail-sentiment split can be inferred.</p>
+<p><strong>Reddit: unavailable.</strong> Fetch failed for r/wallstreetbets, r/stocks, and r/investing. This is a data-collection failure, not evidence that discussion was absent; there are no posts or engagement figures to analyze.</p>
+<h4>2. Cross-source divergences and alignments</h4>
+<p>The available news is internally divided: reported three-month weakness, a difficult 2026 performance backdrop, and resistance around $3,700 contrast with a buy-the-dip argument and a reported weekly gain. The weekly gain does not erase the longer downswing, and the cited Monday morning update itself describes a pullback. Because both social sources are unavailable, it is not possible to determine whether retail traders confirm or oppose the cautious institutional/news framing. The evidence therefore supports a mixed, slightly cautious reading rather than a strong directional consensus.</p>
+<h4>3. Dominant narrative themes</h4>
+<ul><li><strong>Persistent weakness versus a prospective bottom:</strong> the third consecutive monthly decline and the three-month-slide framing dominate the negative case, while the “turning point” and buy-the-dip headlines express hope rather than confirmation of a reversal.</li><li><strong>$3,700 as a test:</strong> the WSJ report identifies this level as a psychological and technical barrier. The supplied headlines indicate difficulty holding above it, but do not provide enough price history to independently assess the level.</li><li><strong>Macro event risk:</strong> the Fed decision on December 9 is explicitly identified as a test of the bullish thesis. A separate headline mentions rising Treasury yields and a firmer dollar, potential headwinds to gold in general, but does not establish a direct causal move in GC=F.</li><li><strong>Limited direct evidence:</strong> several headlines are about gold miners, investment products, or other markets, and the social feeds that could reveal current trader positioning are missing.</li></ul>
+<h4>4. Catalysts and risks surfaced by the data</h4>
+<p><strong>Potential catalysts:</strong> the December 9 Fed decision; the economic report referenced by GuruFocus (the headline does not identify it); and whether GC=F can overcome the reported $3,700 resistance. The cited weekly gain and the buy thesis may indicate scope for stabilization, but neither confirms a durable turn.</p>
+<p><strong>Risks:</strong> continuation of the reported three-month/monthly slide; failure to clear the $3,700 barrier; and a macro backdrop of rising Treasury yields or a firmer dollar. The yield/dollar items are contextual rather than direct GC=F event evidence. The source outages add material uncertainty: there is no usable StockTwits or Reddit sample to validate the news-based reading.</p>
+<h4>5. Key sentiment signals</h4>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Signal</th><th style="text-align:start">Direction</th><th style="text-align:start">Source</th><th style="text-align:start">Supporting evidence</th></tr></thead><tbody><tr><td style="text-align:start">Three-month performance and momentum</td><td style="text-align:start">Bearish</td><td style="text-align:start">The Wall Street Journal</td><td style="text-align:start">Headline reports a third consecutive monthly decline; settlement at $3,637.70, down 0.1%.</td></tr><tr><td style="text-align:start">Resistance/technical hurdle</td><td style="text-align:start">Bearish to cautious</td><td style="text-align:start">The Wall Street Journal</td><td style="text-align:start">$3,700 described as a significant psychological and technical barrier for buyers.</td></tr><tr><td style="text-align:start">Contrarian buy thesis</td><td style="text-align:start">Bullish, unconfirmed</td><td style="text-align:start">24/7 Wall St.</td><td style="text-align:start">A CNBC trader argues the market misreads gold's decline and says now is a time to buy; the December 9 Fed decision is a test.</td></tr><tr><td style="text-align:start">Short-term bounce versus intraday pullback</td><td style="text-align:start">Mixed</td><td style="text-align:start">Yahoo Personal Finance</td><td style="text-align:start">Reports a weekly gain, but says December futures were lower that morning at $3,678 after opening at $3,684.10. These are not verified quotes for the resolved Gold Feb 27 contract.</td></tr><tr><td style="text-align:start">Potential macro pressure</td><td style="text-align:start">Cautious/possibly bearish</td><td style="text-align:start">MT Newswires headline in Yahoo Finance</td><td style="text-align:start">U.S. dollar rose against the Canadian dollar as 10-year Treasury yields edged higher; not a direct GC=F report.</td></tr><tr><td style="text-align:start">Retail positioning</td><td style="text-align:start">Unknown</td><td style="text-align:start">StockTwits</td><td style="text-align:start">Unavailable (HTTPError); no count or bullish/bearish ratio.</td></tr><tr><td style="text-align:start">Community discussion</td><td style="text-align:start">Unknown</td><td style="text-align:start">Reddit: r/wallstreetbets, r/stocks, r/investing</td><td style="text-align:start">Fetch failed; no posts available, which should not be read as no discussion.</td></tr></tbody></table></div>
+<p><strong>Overall assessment:</strong> Mixed, with a modestly cautious tilt (4.7/10). The news flow highlights meaningful weakness and a technical hurdle, while also carrying a buy-the-dip thesis and a reported weekly gain. This is a sentiment snapshot for GC=F, not a price prediction; confidence is low because both social sources are unavailable and several news items are only indirectly relevant.</p></section><section class="section" id="fundamentals"><h2>Fundamentals</h2><h3>GC=F (Gold Feb 27, CMX): Fundamental Information Report</h3>
+<p><strong>As of 2026-11-30.</strong> <code>GC=F</code> is identified as the <strong>Gold Feb 27 futures contract on CMX</strong>, not an operating company. That distinction matters: company financial statements, corporate fundamentals, and insider transactions generally do not apply to a futures contract. The available data are limited to a few market indicators; they do not provide a complete view of gold’s underlying supply, demand, or recent news.</p>
+<h3>Available market information</h3>
+<p>The fundamentals tool returned these figures for <code>GC=F</code>:</p>
+<ul><li><strong>52-week high:</strong> $5,586.20</li><li><strong>52-week low:</strong> $3,425.20</li><li><strong>50-day average:</strong> $4,032.02</li><li><strong>200-day average:</strong> $4,395.90</li></ul>
+<p>The 50-day average is <strong>$363.88 (about 8.3%) below</strong> the 200-day average. This is a weak trend signal in isolation, but it is not enough to establish the contract’s current direction or momentum: the tool did not return a current price, the date range underlying the averages is unspecified, and moving averages alone do not confirm a trend reversal or continuation.</p>
+<p>The reported 52-week range spans <strong>$2,161.00</strong>, with a midpoint of <strong>$4,505.70</strong>. Since no current price was provided, it is not possible to say where <code>GC=F</code> currently sits within that range or to assess its distance from the high, low, or moving averages.</p>
+<h3>Financial statements and company profile</h3>
+<p>No balance-sheet, cash-flow, or income-statement data were available for <code>GC=F</code>. These are company-level documents and are not normally applicable to a gold futures contract. Accordingly, this report cannot evaluate corporate measures such as revenue, earnings, debt, liquidity, or free cash flow for the instrument.</p>
+<p>The tools also returned no issuer profile, contract specifications, settlement details, or underlying gold-market fundamentals. Do not interpret the absence of company financials as evidence about gold’s value or the contract’s market outlook.</p>
+<h3>Recent-week information and insider transactions</h3>
+<p>The available tools did not provide dated news or fundamental developments for the week leading up to 2026-11-30. Therefore, no specific weekly catalyst, such as a change in central-bank demand, mine supply, interest-rate expectations, or currency conditions, can be verified from these results.</p>
+<p>No insider transactions were reported for <code>GC=F</code>. As a futures contract is not an operating company, this result is <strong>not a meaningful corporate insider-buying or selling signal</strong>.</p>
+<h3>Trading implications</h3>
+<ul><li><strong>Trend context:</strong> The 50-day average being below the 200-day average is a cautionary signal, conditional on the averages being contemporaneous and calculated on a comparable basis. It does not establish a trade by itself.</li><li><strong>Levels to monitor:</strong> The reported averages ($4,032.02 and $4,395.90) and 52-week extremes ($3,425.20 and $5,586.20) can serve as reference points. They should not be treated as confirmed support or resistance without current-price and chart context.</li><li><strong>Before acting:</strong> Verify a current <code>GC=F</code> quote and the applicable contract month, then check the latest dated market information and contract specifications. Without those inputs, the tools do not support a reliable price-location assessment or a specific directional recommendation.</li></ul>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Key point</th><th style="text-align:end">Available information</th><th style="text-align:start">Relevance / limitation</th></tr></thead><tbody><tr><td style="text-align:start">Instrument identity</td><td style="text-align:end"><code>GC=F</code> — Gold Feb 27, CMX</td><td style="text-align:start">Futures contract, not an operating company</td></tr><tr><td style="text-align:start">52-week high / low</td><td style="text-align:end">$5,586.20 / $3,425.20</td><td style="text-align:start">Current position in range cannot be determined without a current price</td></tr><tr><td style="text-align:start">50-day average</td><td style="text-align:end">$4,032.02</td><td style="text-align:start">Below the reported 200-day average</td></tr><tr><td style="text-align:start">200-day average</td><td style="text-align:end">$4,395.90</td><td style="text-align:start">50-day average is about 8.3% lower</td></tr><tr><td style="text-align:start">Balance sheet</td><td style="text-align:end">Unavailable</td><td style="text-align:start">Not applicable as a company statement; no usable data returned</td></tr><tr><td style="text-align:start">Cash flow statement</td><td style="text-align:end">Unavailable</td><td style="text-align:start">Not applicable as a company statement; no usable data returned</td></tr><tr><td style="text-align:start">Income statement</td><td style="text-align:end">Unavailable</td><td style="text-align:start">Not applicable as a company statement; no usable data returned</td></tr><tr><td style="text-align:start">Insider transactions</td><td style="text-align:end">None reported</td><td style="text-align:start">Not a meaningful signal for a futures contract</td></tr><tr><td style="text-align:start">Weekly developments</td><td style="text-align:end">Not provided by available tools</td><td style="text-align:start">No dated catalyst or weekly fundamental change can be verified</td></tr><tr><td style="text-align:start">Trading takeaway</td><td style="text-align:end">Cautious trend context; verify live quote and market drivers</td><td style="text-align:start">Data do not support a standalone trade recommendation</td></tr></tbody></table></div></section>
+  <footer>
+    <p>Desk rendering of the daily research notes. Figures and levels follow the source reports.</p>
+    
+  </footer>
+</div>
+</body>
+</html>
