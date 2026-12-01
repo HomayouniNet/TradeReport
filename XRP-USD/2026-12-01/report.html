@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XRP-USD · XRP — Tuesday, 1 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --paper: #f4f0e6;
+  --card: #fffdf8;
+  --ink: #1c1915;
+  --muted: #6d655c;
+  --line: #e3d9c8;
+  --accent: #8d5a16;
+  --accent-soft: #f3e4cc;
+  --warn: #8d2f24;
+  --warn-soft: #f8e4df;
+  --good: #1d6b45;
+  --good-soft: #e3f2e9;
+  --mixed: #3e5c4e;
+  --mixed-soft: #e4eee8;
+  --shadow: 0 16px 40px rgba(58, 42, 18, 0.06);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(141, 90, 22, 0.08), transparent 50%),
+    var(--paper);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  font-size: 16.5px;
+  line-height: 1.65;
+}
+body.lang-fa {
+  font-family: Vazirmatn, "Segoe UI", Tahoma, sans-serif;
+  font-size: 17px;
+  line-height: 1.95;
+}
+body.kind-btc {
+  --accent: #c2410c;
+  --accent-soft: #fde6d8;
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(194, 65, 12, 0.08), transparent 50%),
+    var(--paper);
+}
+body.kind-xrp {
+  --accent: #0e7490;
+  --accent-soft: #d7eef3;
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(14, 116, 144, 0.08), transparent 50%),
+    var(--paper);
+}
+a { color: var(--accent); }
+.wrap { width: min(920px, calc(100% - 32px)); margin: 0 auto; }
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0 8px;
+}
+.brand {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+.lang { display: flex; gap: 6px; }
+.lang a {
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: transparent;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+.lang a.on { background: var(--ink); color: #fffdf8; border-color: var(--ink); }
+.hero { padding: 12px 0 8px; }
+.kicker {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 14px;
+}
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 650;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.15;
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+body.lang-fa h1, body.lang-fa h2, body.lang-fa h3, body.lang-fa h4 {
+  font-family: Vazirmatn, Tahoma, sans-serif;
+  letter-spacing: 0;
+}
+.sub { margin: 8px 0 0; color: var(--muted); }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.badge.warn { background: var(--warn-soft); color: var(--warn); }
+.badge.good { background: var(--good-soft); color: var(--good); }
+.badge.mixed { background: var(--mixed-soft); color: var(--mixed); }
+.badge.neutral { background: #eeeae3; color: #4d463f; }
+.badge small { font-weight: 500; opacity: 0.8; }
+.toc {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 0;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+}
+.section { scroll-margin-top: 72px; }
+.toc a {
+  flex: 0 0 auto;
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+.section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 22px 22px 8px;
+  margin: 0 0 16px;
+}
+.section h2 { margin: 0 0 8px; font-size: 28px; line-height: 1.3; }
+.section h3 { margin: 1.3em 0 0.4em; font-size: 22px; line-height: 1.35; }
+.section h4 { margin: 1.1em 0 0.3em; font-size: 18px; }
+.section p { margin: 0.7em 0; }
+.section ul, .section ol { margin: 0.6em 0 0.8em; padding-inline-start: 1.3em; }
+.section li { margin: 0.28em 0; }
+.section hr { border: 0; border-top: 1px solid var(--line); margin: 1.2em 0; }
+blockquote {
+  margin: 1em 0;
+  padding: 10px 14px;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 12px 12px 0;
+}
+body.lang-fa blockquote { border-radius: 12px 0 0 12px; }
+code {
+  font-family: "IBM Plex Mono", Consolas, monospace;
+  font-size: 0.86em;
+  background: #f3ecdf;
+  padding: 0.05em 0.35em;
+  border-radius: 5px;
+}
+.formula {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  text-align: center;
+  background: #f7f3ea;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.table-wrap { overflow-x: auto; margin: 0.8em 0 1em; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.55; }
+th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; vertical-align: top; }
+th { font-size: 12.5px; color: var(--muted); font-weight: 650; }
+footer {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 8px 0 36px;
+}
+@media print {
+  body { background: white; }
+  .toc, .lang { display: none; }
+  .section { box-shadow: none; break-inside: avoid; }
+}
+
+</style>
+</head>
+<body class="lang-en kind-xrp">
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">Trade Desk</div>
+    <nav class="lang">
+      <a class="on" href="report.html">English</a>
+      <a class="" href="report-fa.html">فارسی</a>
+    </nav>
+  </div>
+  <header class="hero">
+    <p class="kicker">XRP-USD · XRP-USD spot</p>
+    <h1>XRP</h1>
+    <p class="sub">Tuesday, 1 December 2026</p>
+    <div class="badges"><span class="badge warn">Underweight · کم‌وزن <small>Rating</small></span><span class="badge warn">Sell · فروش <small>Trader action</small></span><span class="badge warn">Mildly Bearish 4.1/10 <small>Sentiment</small></span></div>
+  </header>
+  <nav class="toc"><a href="#final">Final decision</a><a href="#trader">Trader plan</a><a href="#plan">Investment plan</a><a href="#market">Market</a><a href="#news">News and macro</a><a href="#sentiment">Sentiment</a></nav>
+  <section class="section" id="final"><h2>Final decision</h2><p><strong>Rating</strong>: Underweight</p>
+<p><strong>Executive Summary</strong>: Reduce XRP-USD toward a ceiling of 50% of your standard risk-approved allocation—not 50% of portfolio assets—or a lower amount required by your portfolio risk budget. After refreshing the supplied snapshot, trim any excess in two tranches, half at the next liquid opportunity and the remainder over the following two trading sessions; accelerate reductions if portfolio limits are breached, retain only unlevered exposure, and do not short or buy merely to reach the ceiling. If the historical levels remain applicable, two consecutive daily closes below $0.90 warrant reducing to at most 25% of standard allocation, while additions require three consecutive closes above $1, improving momentum, and a successful subsequent retest. Use a proposed 2–4-week review horizon, monitor risk daily, and treat these thresholds as review rules rather than guaranteed execution prices.</p>
+<p><strong>Investment Thesis</strong>: The bearish case wins moderately for XRP-USD. The supplied December 1 close of $0.9469 is approximately 17% below the declining 50-day average of $1.13605 and 22% below the declining 200-day average of $1.21641. Negative MACD, RSI of 36, and price below the $0.951515 Bollinger middle line corroborate the weak trend. These observations support an active allocation reduction even if the position is within an otherwise permissible portfolio allocation; they do not establish that further losses are certain.</p>
+<p>The strongest counterevidence is recent stabilization around $0.94–$0.95, a marginal position above the 10-day EMA, and a positive MACD histogram. Those signals warrant retaining limited recovery participation rather than exiting fully. The analysts' repeated SELL language describes selling excess exposure, not liquidating the position; Underweight therefore matches both their substantive recommendation and the supplied rating scale. The conservative analyst's qualification is essential: 50% of standard allocation is a ceiling subject to stricter portfolio constraints, not a universally safe or mandatory holding. If already below the applicable ceiling, no additional sale is required absent a risk-limit breach or deterioration, and no purchase is warranted merely to fill the gap.</p>
+<p>The reported withdrawal of the XRPL lending activation timetable after code-verification issues weakens the near-term catalyst case. Ripple custody, stablecoin, and infrastructure developments do not demonstrate direct demand for XRP-USD in the supplied evidence. Gross escrow releases do not establish net market selling; unavailable social feeds do not establish bearish social sentiment; and the unverified prediction-market Fed probability receives no decisive weight. ATR of $0.0476, approximately 5% of the reference close, favors smaller unlevered sizing rather than an unsupported tight stop. The $1.10–$1.20 recovery scenario is not a sufficiently supported price target.</p>
+<p>Current quotes, the year of the supplied December dates, verified lending status, direct token-demand metrics, net supply/flow data, and the caller's holdings and risk limits are missing. Refresh these before implementing historical price triggers; do not add on this snapshot alone. A sustained reclaim of $1 with improving momentum and a successful retest could justify rebuilding toward 75% of standard allocation, subject to portfolio limits; full allocation requires broader trend repair and independently verified sustained demand for XRP-USD, not merely a lending announcement. Two daily closes below $0.90 would prompt further reduction, but portfolio loss limits take precedence and no floor or precise stop is established. Apply the prior cross-ticker lesson by distinguishing short-window performance from thesis validation: reassess trend, momentum, catalyst status, and available demand/flow evidence at the proposed 2–4-week horizon rather than treating five days of returns as proof.</p>
+<p><strong>Price Target</strong>: not provided</p>
+<p><strong>Time Horizon</strong>: 2–4 weeks, with daily risk monitoring</p></section><section class="section" id="trader"><h2>Trader plan</h2><p><strong>Action</strong>: Sell</p>
+<p><strong>Reasoning</strong>: The research plan favors an underweight position: XRP-USD remains below declining 50-day and 200-day averages, and RSI is weak despite a tentative short-term momentum improvement. Recent stabilization and a positive MACD histogram argue for a measured trim rather than a full exit or short; the plan also explicitly says not to add exposure without confirmation and refreshed data.</p>
+<p><strong>Entry Price</strong>: not provided</p>
+<p><strong>Stop Loss</strong>: not provided</p>
+<p><strong>Position Sizing</strong>: Target 50% of your standard risk-approved allocation (not 50% of portfolio assets); if above target, trim the excess in two tranches. Use unlevered exposure and constrain size to the portfolio risk budget.</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong></p></section><section class="section" id="plan"><h2>Investment plan</h2><p><strong>Recommendation</strong>: Underweight</p>
+<p><strong>Rationale</strong>: For XRP-USD, the bear case wins moderately rather than decisively. The supplied December 1 close of $0.9469 remains below declining 50-day and 200-day averages of $1.1361 and $1.2164; negative MACD and RSI of 36 reinforce that weakness. The reported lending delay removes a dependable near-term catalyst, while Ripple custody and stablecoin developments do not establish demand for XRP-USD. The bull's strongest evidence is the roughly 4.1% rebound from November 20, recent stabilization, and positive MACD histogram. Those support retaining limited recovery exposure, but do not outweigh the established downtrend. Neither distance to moving averages nor unspecified future utility establishes attractive valuation. Gross escrow releases are not demonstrated sales; unverified Fed probabilities and unavailable social data receive no decisive weight. The evidence supports reducing exposure, not a full exit or a short. Current prices, the year of the supplied dates, verified token-demand metrics, and net supply/flow data are missing; this assessment is conditional on the supplied snapshot.</p>
+<p><strong>Strategic Actions</strong>: For XRP-USD, target 50% of the portfolio manager's standard risk-approved allocation, rather than 50% of portfolio assets. If above that target, trim the excess in two tranches: half at the next liquid opportunity after validating that the supplied setup remains applicable, and the balance over the following two trading sessions. Do not buy merely to reach the target if already below it or uninvested; avoid new exposure until confirmation. Treat the quoted prices as snapshot reference levels, not current executable quotes. If applicable, two consecutive daily closes below $0.90 trigger a reduction to at most 25% of standard allocation; do not treat $0.8901 as a guaranteed floor or average down automatically. Consider rebuilding to 75% of standard allocation only after three consecutive daily closes above $1, with continued momentum improvement and a successful subsequent retest. Reconsider a full standard allocation after broader trend repair and independently verified evidence of sustained demand for XRP-USD; a lending announcement alone is insufficient. Use unlevered exposure and liquid limit-order execution, with size further constrained by the portfolio risk budget: supplied ATR of $0.0476 is about 5% of the reference price. Daily-close triggers are review rules, not guaranteed execution prices; portfolio loss limits take precedence. Refresh price/indicator data and verify lending status, net escrow effects, and direct token demand before applying these historical levels; if unavailable, do not add exposure on this snapshot alone.</p></section><section class="section" id="market"><h2>Market</h2><h3>XRP-USD — technical trend report</h3>
+<p><strong>As of 2026-12-01</strong></p>
+<h4>Data check</h4>
+<p>The verified snapshot is the source of truth for exact market values. There is a small close-price discrepancy between the raw price-data output (<strong>0.9468</strong>) and the verified snapshot (<strong>0.9469</strong>) for 2026-12-01; this report uses <strong>0.9469</strong>. The verified row gives an open of <strong>0.942091</strong>, high of <strong>0.962006</strong>, low of <strong>0.935943</strong>, and volume of <strong>1,371,465,728</strong>.</p>
+<h4>Trend and momentum</h4>
+<p>The larger trend remains weak. XRP-USD’s verified close of <strong>0.9469</strong> is below both the <strong>50-day SMA at 1.13605</strong> and the <strong>200-day SMA at 1.21641</strong>; both averages have also been declining through the reported period. That combination points to persistent medium- and longer-term downside pressure. These lagging averages are context, not immediate entry triggers.</p>
+<p>The short-term picture is less one-sided. The close is just above the <strong>10-day EMA at 0.945982</strong>, while the <strong>MACD is negative at -0.0565662</strong> but above its <strong>signal line at -0.0699439</strong>. The <strong>positive MACD histogram of 0.0133777</strong> is consistent with improving short-term momentum relative to the prior trend. It does not yet establish a broader reversal: the MACD line remains below zero, and price remains well below the longer moving averages.</p>
+<p><strong>RSI is 36.0082</strong>—weak, but above the conventional oversold threshold of 30. It has lifted from lower readings reported earlier in November, which fits a partial momentum recovery, but is not by itself evidence that a durable bottom is in.</p>
+<h4>Volatility and price context</h4>
+<p>The verified Bollinger middle line is <strong>0.951515</strong>, with an upper band of <strong>1.01297</strong> and lower band of <strong>0.890064</strong>. The close is slightly below the middle line and between the bands. This is compatible with a short-term pause or consolidation after a sharp decline; it is not a confirmed breakout signal. Band levels are dynamic, so traders should reassess them as new data arrives.</p>
+<p><strong>ATR is 0.0476166</strong>, indicating a substantial typical daily range in dollar terms. ATR has eased from the <strong>0.0574012</strong> reading on 2026-11-24, but XRP-USD can still move enough that tight stops may be vulnerable to ordinary volatility. Position sizing and stop distance should account for this rather than treating a small intraday move as a trend change.</p>
+<p>Recent verified closes show XRP-USD moving from <strong>0.909707 on 2026-11-20</strong> to <strong>0.948 on 2026-11-27</strong>, followed by closes clustered between <strong>0.93899 and 0.9469</strong> from 2026-11-29 through 2026-12-01. That describes a recent pause after weakness; it does not establish a support bounce or a trend reversal.</p>
+<h4>Practical, conditional considerations</h4>
+<ul><li><strong>For a bullish setup:</strong> Treat the 10-day EMA and the Bollinger middle line as near-term reference levels, not standalone buy signals. A sustained move above them, with MACD continuing to improve and RSI strengthening, would provide better evidence of follow-through. The declining 50-day and 200-day SMAs remain significant overhead trend context.</li><li><strong>For a bearish or risk-control plan:</strong> A failure to hold the recent closing area would weaken the short-term stabilization case. Avoid assuming the lower Bollinger band is guaranteed support; it is a volatility reference, not a floor.</li><li><strong>For either direction:</strong> ATR argues for volatility-aware sizing and room for normal price fluctuation. Consider waiting for confirmation rather than acting on a single close or indicator crossover.</li></ul>
+<h4>Selected indicators</h4>
+<p>These eight were chosen to cover trend at multiple horizons, short-term momentum, volatility context, and risk management. Some overlap is intentional: the two Bollinger bands together frame a range, while the three moving averages serve distinct time horizons.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Indicator</th><th style="text-align:end">Latest verified reading</th><th style="text-align:start">What it adds for XRP-USD</th></tr></thead><tbody><tr><td style="text-align:start"><code>close_10_ema</code></td><td style="text-align:end">0.945982</td><td style="text-align:start">Short-term trend reference; close is marginally above it.</td></tr><tr><td style="text-align:start"><code>close_50_sma</code></td><td style="text-align:end">1.13605</td><td style="text-align:start">Medium-term trend context; declining and above price.</td></tr><tr><td style="text-align:start"><code>close_200_sma</code></td><td style="text-align:end">1.21641</td><td style="text-align:start">Longer-term trend filter; above price and also declining.</td></tr><tr><td style="text-align:start"><code>macd</code></td><td style="text-align:end">-0.0565662</td><td style="text-align:start">Momentum direction; still negative, though improving relative to its signal.</td></tr><tr><td style="text-align:start"><code>rsi</code></td><td style="text-align:end">36.0082</td><td style="text-align:start">Momentum and oversold context; weak, but not below 30.</td></tr><tr><td style="text-align:start"><code>boll_ub</code></td><td style="text-align:end">1.01297</td><td style="text-align:start">Upper volatility reference for assessing an upside expansion.</td></tr><tr><td style="text-align:start"><code>boll_lb</code></td><td style="text-align:end">0.890064</td><td style="text-align:start">Lower volatility reference; not a guaranteed support level.</td></tr><tr><td style="text-align:start"><code>atr</code></td><td style="text-align:end">0.0476166</td><td style="text-align:start">Volatility measure useful for sizing and stop planning.</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Key point</th><th style="text-align:start">Evidence</th><th style="text-align:start">Trading implication</th></tr></thead><tbody><tr><td style="text-align:start">Broader trend remains weak</td><td style="text-align:start">Close 0.9469 is below the 50-day and 200-day SMAs</td><td style="text-align:start">Treat rallies cautiously until trend evidence improves.</td></tr><tr><td style="text-align:start">Short-term momentum has improved, but remains tentative</td><td style="text-align:start">MACD is above its signal, while still below zero; close is barely above the 10-day EMA</td><td style="text-align:start">Seek follow-through before treating this as a reversal.</td></tr><tr><td style="text-align:start">Price is near the Bollinger middle line</td><td style="text-align:start">Close 0.9469 versus middle line 0.951515</td><td style="text-align:start">Watch whether price can reclaim and hold the benchmark; avoid reading a single touch as confirmation.</td></tr><tr><td style="text-align:start">Volatility remains meaningful</td><td style="text-align:start">ATR 0.0476166</td><td style="text-align:start">Use volatility-aware position size and risk limits.</td></tr></tbody></table></div>
+<p><em>Technical analysis is uncertain and should be considered alongside each trader’s risk limits and time horizon.</em></p></section><section class="section" id="news"><h2>News and macro</h2><h3>XRP-USD — Weekly news and macro briefing</h3>
+<p><strong>As of December 1, 2026 | News window: November 24–December 1</strong></p>
+<h3>Executive read</h3>
+<p>The near-term picture for <strong>XRP-USD</strong> is fragile, with a credible negative catalyst now competing against potential longer-term ecosystem developments. News reports put <strong>XRP-USD near $0.95 and below $1</strong> after a weak November, while Ripple and XRPL validators reportedly withdrew support for the planned native lending amendments after formal verification found code issues. That removes the previously reported December 9–11 activation timetable and weakens a near-term catalyst narrative.</p>
+<p>Macro conditions also look less supportive of risk assets: FRED shows the effective federal funds rate at <strong>3.88% in November</strong>, up from <strong>3.63% in August</strong>, and the 10-year Treasury yield at <strong>4.93% on November 30</strong>. Most strikingly, the retrieved Polymarket snapshot assigns <strong>94%</strong> to a 25-basis-point Fed hike on December 9. That is a market-implied probability—not a confirmed outcome—and is sufficiently consequential and unusual that traders should verify it against official Fed communications and other rate-market sources before positioning.</p>
+<p>There are tentative offsets: one report describes a crypto rebound at the start of December, and Ripple-related stablecoin and institutional-payment stories point to continued business activity. Neither establishes strong demand for <strong>XRP-USD</strong> itself. The resulting setup favors cautious, event-aware risk management over assuming either a durable recovery or a straight-line decline.</p>
+<h3>XRP-USD news and market drivers</h3>
+<h4>1. XRPL lending launch is no longer a reliable near-term catalyst</h4>
+<p>The most consequential asset-specific report says Ripple and validators withdrew votes for XRPL native lending amendments after formal verification identified issues in the lending code. The reported December 9 and December 11 activation dates were scrapped.</p>
+<p>This changes the near-term story: articles earlier in the week described lending as approaching launch, but the withdrawal report conflicts with that countdown. Treat the launch as <strong>delayed or uncertain</strong>, rather than pricing in a scheduled activation. Even if the feature eventually launches, the effect on <strong>XRP-USD</strong> will depend on actual usage and whether lending creates demand for XRP, rather than simply activity elsewhere in the XRPL ecosystem.</p>
+<h4>2. Price and sentiment: below $1, with $0.90 a watchpoint</h4>
+<p>Asset-specific coverage reports <strong>XRP-USD near $0.95</strong>, below the widely watched $1 level, after a difficult November. One article cites a possible analyst rebound area of <strong>$1.10–$1.20</strong>, but that is a reported view, not a verified technical forecast. Another article says Kalshi traders see a 78% chance of a drop below $0.90; this was reported secondhand in the news feed, and no matching direct market quote was retrieved here.</p>
+<p>For trading purposes, <strong>$1.00 and $0.90 are attention levels, not confirmed support or resistance</strong>. A sustained move back above $1 could improve short-term sentiment; a break below $0.90 would strengthen the downside scenario. The retrieved Polymarket XRP markets did not provide a direct probability for a $0.90 test. Their listed year-end targets instead assigned low probabilities to <strong>XRP-USD</strong> reaching $2.60 (2%), $3 (1%), $5 (0.5%), or $8 (0.4%), and a 2% probability to a $0.20 dip. These markets had materially lower trading volume than the Fed markets and should be treated as limited, event-specific signals—not price forecasts.</p>
+<h4>3. Supply, stablecoins, and institutional adoption</h4>
+<p>A report says Ripple released <strong>1 billion XRP from escrow on December 1</strong>. This is a supply-related headline worth tracking, but the retrieved information does not establish how much was sold into the market or how the release interacted with escrow returns. Avoid treating the gross release as equivalent to a net 1-billion-XRP increase in circulating supply without further confirmation.</p>
+<p>Other reports say Ripple’s RLUSD ranked third among fiat-backed dollar stablecoins and describe a Turkish bank using Ripple Custody. These are relevant to Ripple’s broader business and payments infrastructure, but they do <strong>not</strong> by themselves demonstrate immediate buying demand for <strong>XRP-USD</strong>. Separate company/ecosystem adoption from token price demand.</p>
+<h4>4. Crypto-wide flow and momentum signals are mixed</h4>
+<p>Recent headlines describe November as exceptionally weak for Bitcoin and report record monthly outflows from U.S. spot Bitcoin ETFs, while another says crypto opened December with a rally. A separate report notes ETF inflows into NEAR and HBAR, but not XRP. Taken together, the coverage suggests a possible short-term bounce after a poor month, but not clear evidence of broad, sustained crypto inflows that would reliably support <strong>XRP-USD</strong>.</p>
+<h3>Macro conditions relevant to XRP-USD</h3>
+<ul><li><strong>Policy rate:</strong> FRED’s effective federal funds rate was <strong>3.88% in November</strong>, versus 3.63% from June through August and 3.75% in September. This indicates a recent rise in the effective rate.</li><li><strong>December Fed pricing:</strong> Polymarket showed <strong>94%</strong> for a 25-basis-point increase and 5% for a 50-basis-point-or-larger increase after the December 9 meeting; probabilities for a cut or no change were near zero in that snapshot. Prediction-market odds can move and are not official guidance. Given the importance of this signal, confirm it independently before making a trade decision.</li><li><strong>Treasuries:</strong> The 10-year yield was <strong>4.93% on November 30</strong>. It fell from 5.15% on November 13 but remained elevated relative to early September’s 4.79%. Higher yields can weigh on speculative assets by raising the opportunity cost of holding them and tightening financial conditions.</li><li><strong>Inflation:</strong> The latest CPI index observation returned was <strong>337.476 for October</strong>, up 1.48% from June’s 332.568. This is a change in the index over four months, <strong>not</strong> an annual inflation rate; the data retrieved here do not establish the latest year-over-year inflation rate.</li><li><strong>Labor:</strong> Unemployment was <strong>4.1% in October</strong>, down from 4.2% in June and September. This is a relatively stable reading, but alone does not settle the policy outlook.</li></ul>
+<p>The macro combination—rising short-term policy rates in recent observations, an elevated 10-year yield, and unusually hawkish December meeting odds in the retrieved prediction-market data—argues against assuming an easy liquidity backdrop for <strong>XRP-USD</strong>. If the hike odds are validated and persist, that would be a near-term risk; if they prove to be an unreliable snapshot or decline, the macro headwind could ease.</p>
+<h3>Actionable scenarios for XRP-USD</h3>
+<p><strong>Downside case:</strong> The lending delay removes a catalyst, <strong>XRP-USD</strong> remains below $1, and broader crypto weakness or a confirmed restrictive Fed outcome adds pressure. Watch whether the reported $0.90 area gives way; do not treat a news-derived threshold as guaranteed support.</p>
+<p><strong>Stabilization case:</strong> The December crypto rebound broadens, <strong>XRP-USD</strong> holds above the reported $0.90 watchpoint, and price reclaims $1. That could support a short-term recovery attempt, but the lending delay still argues for requiring evidence of follow-through rather than buying solely on launch expectations.</p>
+<p><strong>Execution and risk controls:</strong> Recheck the XRPL amendment status, confirm the Fed rate-market picture from authoritative sources, and monitor broader crypto flows. Given the headline and event risk, consider smaller exposure or defined risk rather than relying on a single catalyst. The retrieved information does not include a verified technical chart, direct exchange-flow data, or confirmed XRP-specific ETF flows, so it is insufficient to set precise stop levels or establish a high-conviction directional target.</p>
+<h3>Key points</h3>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Driver</th><th style="text-align:start">Evidence available as of Dec. 1</th><th style="text-align:start">Implication for XRP-USD</th><th style="text-align:start">What to watch</th></tr></thead><tbody><tr><td style="text-align:start">XRPL lending</td><td style="text-align:start">Validators reportedly withdrew votes after code-verification issues; reported Dec. 9–11 launch dates scrapped</td><td style="text-align:start">Removes a near-term catalyst; prior launch headlines are now stale or conflicting</td><td style="text-align:start">Formal amendment status and a revised activation timetable</td></tr><tr><td style="text-align:start">Price and sentiment</td><td style="text-align:start">News reports XRP-USD near $0.95, below $1, after a weak November</td><td style="text-align:start">Fragile sentiment; $1 and $0.90 are watchpoints, not confirmed technical levels</td><td style="text-align:start">Whether price reclaims $1 or breaks below $0.90</td></tr><tr><td style="text-align:start">Fed outlook</td><td style="text-align:start">Polymarket snapshot: 94% for a 25 bp hike on Dec. 9; effective rate 3.88% in November</td><td style="text-align:start">Potential risk-asset headwind, but probability is not a confirmed decision</td><td style="text-align:start">Verify odds against official Fed and rate-market sources</td></tr><tr><td style="text-align:start">Treasury yields</td><td style="text-align:start">10-year yield at 4.93% on Nov. 30; below mid-November highs but still elevated</td><td style="text-align:start">Higher yields may constrain speculative-asset appetite</td><td style="text-align:start">Yield direction and any change in market expectations</td></tr><tr><td style="text-align:start">Inflation and jobs</td><td style="text-align:start">CPI index up 1.48% from June to October; unemployment 4.1% in October</td><td style="text-align:start">Mixed context; these figures alone do not establish the Fed’s next move</td><td style="text-align:start">New inflation and labor releases</td></tr><tr><td style="text-align:start">XRP supply</td><td style="text-align:start">Reported 1 billion XRP escrow release on Dec. 1</td><td style="text-align:start">Supply headline; net market impact cannot be inferred from gross release alone</td><td style="text-align:start">Circulating-supply changes and evidence of actual selling</td></tr><tr><td style="text-align:start">Ripple ecosystem</td><td style="text-align:start">RLUSD and institutional infrastructure reports</td><td style="text-align:start">Supports ecosystem relevance, not necessarily direct XRP-USD demand</td><td style="text-align:start">Usage data showing a link to XRP token demand</td></tr><tr><td style="text-align:start">Crypto flows</td><td style="text-align:start">Reports cite a weak November and Bitcoin ETF outflows, alongside an early-December crypto rebound</td><td style="text-align:start">Broad risk sentiment remains mixed</td><td style="text-align:start">Whether inflows and any rebound broaden beyond a brief bounce</td></tr></tbody></table></div></section><section class="section" id="sentiment"><h2>Sentiment</h2><p><strong>Overall Sentiment:</strong> <strong>Mildly Bearish</strong> (Score: 4.1/10) <strong>Confidence:</strong> Low</p>
+<h3>XRP-USD sentiment report (2026-11-24 to 2026-12-01)</h3>
+<h4>1. Source-by-source breakdown</h4>
+<p><strong>News headlines (Yahoo Finance feed): bearish near-term framing, with a few constructive longer-term or ecosystem signals.</strong> The headline set is dominated by weakness and uncertainty: XRP is described as below $1, down about a quarter recently, around yearly lows, roughly 74% below its record high, and having lost about half its value in 2026. Headlines also surface downside concerns, including a Kalshi-implied 78% chance of a fall below $0.90 and an analyst scenario of a possible drop toward $0.50. These are headline claims and forecasts, not independently verified outcomes in the provided data. A key direct negative development is that Ripple and validators withdrew votes on XRP Ledger lending amendments after formal verification found code issues, cancelling the planned Dec. 9/11 activation timing. This weakens a prominent near-term catalyst and adds execution uncertainty.</p>
+<p>There are countervailing signals: Ripple’s RLUSD is reported to rank third among fiat-backed dollar stablecoins, a Turkish bank is using Ripple Custody, a stablecoin/market-infrastructure interview describes Ripple partnerships, and some coverage discusses a potential XRP Ledger lending use case and possible recovery into 2027. Bitcoin reportedly opened December with a rally after a severe November, which could improve broad crypto risk appetite, but the same feed emphasizes major market weakness and record Bitcoin ETF outflows. These positive items chiefly concern Ripple’s business, infrastructure, or possible future utility; they do not establish direct XRP demand. The lending coverage is also internally inconsistent across headlines: earlier stories describe an activation countdown, while the later report says votes were withdrawn and dates cancelled. The withdrawal/verification issue is the more consequential update in the supplied headlines.</p>
+<p><strong>StockTwits: unavailable.</strong> The feed returned an HTTP error, so there are no message counts, user-tag ratios, or post-level opinions to assess. No bullish/bearish retail split should be inferred.</p>
+<p><strong>Reddit: unavailable.</strong> Fetching r/CryptoCurrency and r/CryptoMarkets failed; this is a collection failure, not evidence that those communities had no discussion. There are no post counts or excerpts to analyze.</p>
+<h4>2. Cross-source divergences and alignments</h4>
+<p>The only substantive source is the news feed, so a genuine cross-source sentiment divergence cannot be measured. Within the news itself, near-term price and catalyst framing is negative, while ecosystem/institutional adoption stories and longer-horizon rebound scenarios provide a limited constructive counterweight. The headlines offer no reliable social-media confirmation or contradiction because both social sources are unavailable. Broad crypto conditions are mixed in the news: November weakness and record Bitcoin ETF outflows sit alongside a reported early-December Bitcoin rally.</p>
+<h4>3. Dominant narrative themes</h4>
+<ol><li><strong>Price damage and downside risk:</strong> below-$1 trading, yearly lows, a steep 2026 decline, and discussion of lower support scenarios dominate the tone.</li><li><strong>Lending upgrade uncertainty:</strong> the XRP Ledger lending feature had been promoted as a potential catalyst, but the reported withdrawal of validator votes after code-verification issues cancels the targeted activation dates and raises execution risk.</li><li><strong>Ripple ecosystem progress versus token-value uncertainty:</strong> RLUSD rankings, Ripple Custody usage, and payments/infrastructure partnerships are constructive for Ripple’s ecosystem narrative, but the headlines themselves question whether lending or these businesses translate into direct XRP buying.</li><li><strong>Supply and broader-market overhang:</strong> repeated coverage highlights escrow releases/supply math, while weak crypto-market conditions, Bitcoin ETF outflows, and sensitivity to a Federal Reserve decision weigh on risk appetite. The supplied data does not quantify resulting XRP flows.</li></ol>
+<h4>4. Catalysts and risks surfaced by the data</h4>
+<p><strong>Potential catalysts:</strong> resolution of the lending code-verification problem and a credible revised activation schedule; evidence that lending, RLUSD, custody, or payments activity creates measurable demand for XRP; a supportive Federal Reserve decision or sustained recovery in broader crypto markets; and stabilization or reversal after the reported November selloff. These are conditional possibilities, not confirmed outcomes.</p>
+<p><strong>Risks:</strong> further delay or failure of the lending amendment; XRP remaining below $1 or breaking lower toward levels discussed in the headlines; ongoing escrow-related supply concerns; weak market-wide crypto sentiment and ETF outflows; and a disconnect between Ripple ecosystem growth and XRP token demand. Price forecasts, prediction-market probabilities, and speculative long-term valuation stories are opinions or scenarios, not guarantees.</p>
+<h4>5. Key sentiment signals</h4>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Signal</th><th style="text-align:start">Direction</th><th style="text-align:start">Source</th><th style="text-align:start">Supporting evidence</th></tr></thead><tbody><tr><td style="text-align:start">Near-term price narrative</td><td style="text-align:start">Bearish</td><td style="text-align:start">News headlines</td><td style="text-align:start">XRP described below $1, near yearly lows, down about a quarter recently and about half in 2026; headlines discuss possible $0.90 and $0.50 levels.</td></tr><tr><td style="text-align:start">XRP Ledger lending catalyst</td><td style="text-align:start">Bearish / uncertain</td><td style="text-align:start">News headlines</td><td style="text-align:start">Ripple and validators reportedly withdrew votes after formal verification found code issues; Dec. 9/11 activation dates were cancelled.</td></tr><tr><td style="text-align:start">Ripple ecosystem developments</td><td style="text-align:start">Mildly bullish, indirect</td><td style="text-align:start">News headlines</td><td style="text-align:start">RLUSD reported third among fiat-backed dollar stablecoins; Turkish bank uses Ripple Custody; infrastructure partnerships are described. Direct XRP demand is not established.</td></tr><tr><td style="text-align:start">Macro and crypto-market backdrop</td><td style="text-align:start">Mixed to bearish</td><td style="text-align:start">News headlines</td><td style="text-align:start">Severe November losses and record Bitcoin ETF outflows contrast with a reported early-December Bitcoin rally; Fed decision is highlighted as a near-term event.</td></tr><tr><td style="text-align:start">Retail trader sentiment</td><td style="text-align:start">Unavailable</td><td style="text-align:start">StockTwits</td><td style="text-align:start">HTTP error; no messages, counts, or labeled sentiment ratios supplied.</td></tr><tr><td style="text-align:start">Crypto-community discussion</td><td style="text-align:start">Unavailable</td><td style="text-align:start">Reddit</td><td style="text-align:start">Fetch failed for r/CryptoCurrency and r/CryptoMarkets; absence of fetched posts is not evidence of no discussion.</td></tr></tbody></table></div>
+<p><strong>Overall read:</strong> The available evidence leans mildly bearish for XRP-USD over this period, mainly because price weakness coincides with a setback to the much-discussed lending catalyst. Ecosystem progress offers a modest offset but is not shown to translate directly into XRP demand. Confidence is low because both social sources failed and the news headlines provide limited, partly forward-looking evidence. This is a sentiment signal for the trader to weigh alongside other analysis, not a price prediction.</p></section>
+  <footer>
+    <p>Desk rendering of the daily research notes. Figures and levels follow the source reports.</p>
+    
+  </footer>
+</div>
+</body>
+</html>
