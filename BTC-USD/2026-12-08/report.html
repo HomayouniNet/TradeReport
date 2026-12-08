@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTC-USD · Bitcoin — Tuesday, 8 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --paper: #f4f0e6;
+  --card: #fffdf8;
+  --ink: #1c1915;
+  --muted: #6d655c;
+  --line: #e3d9c8;
+  --accent: #8d5a16;
+  --accent-soft: #f3e4cc;
+  --warn: #8d2f24;
+  --warn-soft: #f8e4df;
+  --good: #1d6b45;
+  --good-soft: #e3f2e9;
+  --mixed: #3e5c4e;
+  --mixed-soft: #e4eee8;
+  --shadow: 0 16px 40px rgba(58, 42, 18, 0.06);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(141, 90, 22, 0.08), transparent 50%),
+    var(--paper);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  font-size: 16.5px;
+  line-height: 1.65;
+}
+body.lang-fa {
+  font-family: Vazirmatn, "Segoe UI", Tahoma, sans-serif;
+  font-size: 17px;
+  line-height: 1.95;
+}
+body.kind-btc {
+  --accent: #c2410c;
+  --accent-soft: #fde6d8;
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(194, 65, 12, 0.08), transparent 50%),
+    var(--paper);
+}
+body.kind-xrp {
+  --accent: #0e7490;
+  --accent-soft: #d7eef3;
+  background:
+    radial-gradient(1200px 400px at 100% -10%, rgba(14, 116, 144, 0.08), transparent 50%),
+    var(--paper);
+}
+a { color: var(--accent); }
+.wrap { width: min(920px, calc(100% - 32px)); margin: 0 auto; }
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0 8px;
+}
+.brand {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+.lang { display: flex; gap: 6px; }
+.lang a {
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: transparent;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+.lang a.on { background: var(--ink); color: #fffdf8; border-color: var(--ink); }
+.hero { padding: 12px 0 8px; }
+.kicker {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 14px;
+}
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 650;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.15;
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+body.lang-fa h1, body.lang-fa h2, body.lang-fa h3, body.lang-fa h4 {
+  font-family: Vazirmatn, Tahoma, sans-serif;
+  letter-spacing: 0;
+}
+.sub { margin: 8px 0 0; color: var(--muted); }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.badge.warn { background: var(--warn-soft); color: var(--warn); }
+.badge.good { background: var(--good-soft); color: var(--good); }
+.badge.mixed { background: var(--mixed-soft); color: var(--mixed); }
+.badge.neutral { background: #eeeae3; color: #4d463f; }
+.badge small { font-weight: 500; opacity: 0.8; }
+.toc {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 0;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+}
+.section { scroll-margin-top: 72px; }
+.toc a {
+  flex: 0 0 auto;
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+.section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 22px 22px 8px;
+  margin: 0 0 16px;
+}
+.section h2 { margin: 0 0 8px; font-size: 28px; line-height: 1.3; }
+.section h3 { margin: 1.3em 0 0.4em; font-size: 22px; line-height: 1.35; }
+.section h4 { margin: 1.1em 0 0.3em; font-size: 18px; }
+.section p { margin: 0.7em 0; }
+.section ul, .section ol { margin: 0.6em 0 0.8em; padding-inline-start: 1.3em; }
+.section li { margin: 0.28em 0; }
+.section hr { border: 0; border-top: 1px solid var(--line); margin: 1.2em 0; }
+blockquote {
+  margin: 1em 0;
+  padding: 10px 14px;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 12px 12px 0;
+}
+body.lang-fa blockquote { border-radius: 12px 0 0 12px; }
+code {
+  font-family: "IBM Plex Mono", Consolas, monospace;
+  font-size: 0.86em;
+  background: #f3ecdf;
+  padding: 0.05em 0.35em;
+  border-radius: 5px;
+}
+.formula {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  text-align: center;
+  background: #f7f3ea;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.table-wrap { overflow-x: auto; margin: 0.8em 0 1em; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.55; }
+th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; vertical-align: top; }
+th { font-size: 12.5px; color: var(--muted); font-weight: 650; }
+footer {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 8px 0 36px;
+}
+@media print {
+  body { background: white; }
+  .toc, .lang { display: none; }
+  .section { box-shadow: none; break-inside: avoid; }
+}
+
+</style>
+</head>
+<body class="lang-en kind-btc">
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">Trade Desk</div>
+    <nav class="lang">
+      <a class="on" href="report.html">English</a>
+      <a class="" href="report-fa.html">فارسی</a>
+    </nav>
+  </div>
+  <header class="hero">
+    <p class="kicker">BTC-USD · BTC-USD spot</p>
+    <h1>Bitcoin</h1>
+    <p class="sub">Tuesday, 8 December 2026</p>
+    <div class="badges"><span class="badge warn">Underweight · کم‌وزن <small>Rating</small></span><span class="badge warn">Sell · فروش <small>Trader action</small></span><span class="badge warn">Bearish · نزولی 3.2/10 <small>Sentiment</small></span></div>
+  </header>
+  <nav class="toc"><a href="#final">Final decision</a><a href="#trader">Trader plan</a><a href="#plan">Investment plan</a><a href="#market">Market</a><a href="#news">News and macro</a><a href="#sentiment">Sentiment</a></nav>
+  <section class="section" id="final"><h2>Final decision</h2><p><strong>Rating</strong>: Underweight</p>
+<p><strong>Executive Summary</strong>: For BTC-USD, favor a measured reduction, not a full exit: after validating the snapshot date and current indicators, use 0.50× your standard BTC-USD allocation as a provisional tactical reference—not a percentage of portfolio assets or a mandatory destination—and fit it to your concentration, liquidity needs and loss limits. Trim excess exposure in two measured tranches without waiting for a rally; do not force sales from an already appropriately sized position, mechanically add to reach the reference, or initiate exposure before recovery confirmation. Remain unlevered and prioritize sizing over tight stops; the supplied $43,018.34 downside checkpoint and $50,886.88 recovery reference require revalidation and are not standing orders. Apply this tactical stance over 2–4 weeks, reviewing daily closes consistently and reassessing sooner if portfolio limits or market conditions require.</p>
+<p><strong>Investment Thesis</strong>: The bearish tactical case for BTC-USD wins moderately. The supplied Dec. 8 close of $47,489.96 is below the 10 EMA of $50,886.88, 50 SMA of $67,748.19 and 200 SMA of $70,411.55; MACD is negative and below its signal. These correlated, lagging indicators describe one impaired trend, not independent predictions of another decline. They nevertheless outweigh the evidence for a confirmed reversal. The analysts' SELL language consistently describes partial reductions of excess exposure, so Underweight—not the rating scale's full-exit Sell—is the appropriate decision.</p>
+<p>The strongest counterargument limits conviction and the size of the reduction: BTC-USD rebounded approximately 10.4% from the Dec. 5 close of $43,018.34, and RSI of 25.96 leaves room for further countertrend strength. Neither establishes a durable low, but both argue against liquidation or initiating shorts. The aggressive analyst is persuasive that waiting indefinitely for confirmation can leave excess risk in place; the conservative and neutral analysts are stronger on sizing. A 0.50× reference is not a demonstrated safe allocation, and actual holdings, cash, concentration and loss tolerance are missing. Establish or confirm the applicable risk budget promptly rather than treating its absence as permission to delay.</p>
+<p>The supplied ATR of $3,660.56 is approximately 7.7% of the close. It supports volatility-aware sizing, not a directional forecast or maximum-loss estimate. Tight stops cannot make an oversized position safe or guarantee execution prices. Two tranches diversify execution timing but cannot protect the unsold exposure or guarantee better prices.</p>
+<p>Other evidence receives less weight. Strive's reported purchase and reports of treasury-company sales do not establish aggregate demand or net outflows. Bearish sentiment is low-confidence, and unavailable social feeds establish neither capitulation nor recovery. Reported Treasury yield of 5.01% and VIX of 23.26 are qualified cautions, not verified current catalysts; an equity rebound does not establish a BTC-USD recovery. Quantum-security coverage demonstrates neither an imminent compromise nor an immediate demand catalyst. BTC-USD is a crypto asset, and missing company fundamentals are not a bearish premise.</p>
+<p>What would change the call: after refreshing the data, two consecutive daily closes above the then-current 10 EMA, historically $50,886.88, alongside an improving MACD histogram would prompt review toward 0.75× standard BTC-USD exposure, subject to portfolio limits. Sustained recovery above the then-current Bollinger middle band, historically near $56,170, with verified broader demand would support considering standard exposure; that demand evidence is currently missing. A daily close below $43,018.34, if the historical reference remains relevant, would prompt reassessment toward 0.25× standard exposure, with portfolio loss limits potentially requiring earlier action. That level is a closing reference, not a verified intraday low or established support, and these are proposed review rules rather than tested trading thresholds.</p>
+<p>Prior BTC-USD Underweight calls coincided with substantial negative five-day returns and reported relative performance. Those outcomes are directionally consistent with reducing exposure during weak trends, but they do not validate the specific allocation multiples, establish the cause of declines, or settle a multiweek thesis. Apply that lesson by evaluating this decision over its stated 2–4-week review horizon using refreshed prices and verified aggregate-demand evidence. The Dec. 8 snapshot's year and current applicability are unestablished; no live entry price, reliable executable stop or defensible price target can be derived from this record.</p>
+<p><strong>Price Target</strong>: not provided</p>
+<p><strong>Time Horizon</strong>: 2–4 weeks, with daily risk review; execution only after data validation</p></section><section class="section" id="trader"><h2>Trader plan</h2><p><strong>Action</strong>: Sell</p>
+<p><strong>Reasoning</strong>: The research plan calls for an Underweight position, and the technical structure supports trimming rather than adding: BTC-USD closed at $47,489.96, below its 10 EMA, 50 SMA, and 200 SMA, while MACD remains below its signal. The rebound and oversold RSI leave room for further countertrend strength, so this is a measured reduction—not a claim that the long-term thesis is broken. The cited snapshot may not reflect live conditions, and its $3,660.56 ATR argues for conservative sizing rather than a tight stop.</p>
+<p><strong>Entry Price</strong>: not provided</p>
+<p><strong>Stop Loss</strong>: not provided</p>
+<p><strong>Position Sizing</strong>: Target 0.50× the portfolio's standard BTC-USD allocation; if currently above target, trim toward it in two tranches. If below target, do not add mechanically; remain unlevered. Reassess against validated current prices and indicators before trading.</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong></p></section><section class="section" id="plan"><h2>Investment plan</h2><p><strong>Recommendation</strong>: Underweight</p>
+<p><strong>Rationale</strong>: For BTC-USD, the bear wins on the actionable near-term evidence, though not on a claim that the long-term thesis has failed. The supplied Dec. 8 close of $47,489.96 is below the cited 10 EMA, 50 SMA and 200 SMA, and MACD is below its signal line. These related indicators describe one coherent bearish regime, rather than independent proofs of further losses. The bull's strongest counterpoints are the roughly 10% rebound from the Dec. 5 close, oversold RSI of 25.96, and the possibility of durable demand for a scarce network asset. They justify retaining modest exposure, but do not establish a favorable entry. Missing aggregate flow and adoption data are uncertainty, not evidence of outflows; isolated corporate headlines cannot resolve that uncertainty. Reported macro headwinds reinforce caution, while quantum concerns and unverified relative-performance claims deserve little decision weight. Underweight, rather than Sell, reflects the stronger current bearish evidence without assuming the rebound must fail or the long-term case is broken. This assessment uses only the supplied snapshot; its year and current market applicability are not established.</p>
+<p><strong>Strategic Actions</strong>: For BTC-USD, target 0.50 times the portfolio's standard BTC-USD allocation, subject to the trader's actual holdings and risk limits. If above target, trim toward it in two execution tranches rather than waiting indefinitely for a bounce; if already below target, do not mechanically add just to reach the ceiling. For an unallocated portfolio, defer initiation pending confirmation. Use unlevered exposure and avoid automatic averaging down. The supplied ATR of $3,660.56 is approximately 7.7% of the cited close, so control risk chiefly through sizing rather than tight stops; stops cannot guarantee execution prices. Treat $43,018.34 as the Dec. 5 closing reference, not a verified intraday low: a daily close below it triggers a reduction toward 0.25 times standard allocation and reassessment. Consider restoring exposure to 0.75 times standard allocation only after two consecutive daily closes above the then-current 10 EMA, cited near $50,887, alongside an improving MACD histogram. Consider a standard allocation only after sustained recovery above the then-current Bollinger middle band, cited near $56,170, and verified evidence of broader demand; that demand evidence is missing here. These are proposed decision rules, not historically tested thresholds. Review daily closes consistently in this continuously traded market. Before placing orders, the trader must validate the snapshot's date, current prices and updated indicators; do not submit orders blindly at historical reference levels.</p></section><section class="section" id="market"><h2>Market</h2><h3>BTC-USD — technical market report</h3>
+<p><strong>As of 2026-12-08</strong></p>
+<h3>Market read</h3>
+<p>BTC-USD is in a pronounced bearish trend, with a sharp recent selloff followed by a modest rebound. The rebound has not yet changed the broader technical picture: the latest close remains below the 10 EMA, 50 SMA, and 200 SMA, while MACD remains negative and below its signal line. RSI is oversold, but that signals stretched downside momentum—not confirmation that a durable low is in place.</p>
+<p>The latest verified daily row for BTC-USD shows an open of <strong>$47,401.73</strong>, high of <strong>$48,075.14</strong>, low of <strong>$46,197.66</strong>, close of <strong>$47,489.96</strong>, and volume of <strong>28,268,806,144</strong>. After closing at <strong>$43,018.34 on Dec 5</strong>, BTC-USD closed at <strong>$46,408.95 on Dec 6</strong>, <strong>$47,403.43 on Dec 7</strong>, and <strong>$47,489.96 on Dec 8</strong>. That is a short-term bounce in the closing data, but the latest candle’s high was only modestly above its close; the recent data does not by itself establish a trend reversal.</p>
+<p>The selloff was accompanied by exceptionally large reported daily volumes: <strong>137,902,486,079 on Dec 3</strong>, <strong>95,890,660,337 on Dec 4</strong>, and <strong>84,404,762,936 on Dec 5</strong>. This is consistent with unusually intense trading during the decline, but volume alone cannot confirm that selling is exhausted or that a bottom has formed.</p>
+<h3>Selected indicators and interpretation</h3>
+<p>The following <strong>eight indicators</strong> give a useful mix of trend, momentum, volatility, and price-envelope context without relying on multiple versions of the same signal.</p>
+<ol><li><strong>close_50_sma — medium-term trend</strong></li></ol>
+<p>The verified 50 SMA is <strong>$67,748.19</strong>. BTC-USD is well below it, indicating substantial medium-term weakness. The supplied series shows the 50 SMA declining into Dec 8, so it is not yet acting as evidence of a trend turning upward.</p>
+<ol><li><strong>close_200_sma — longer-term trend filter</strong></li></ol>
+<p>The verified 200 SMA is <strong>$70,411.55</strong>, also above BTC-USD’s latest close. The 200 SMA is above the 50 SMA, a bearish alignment. Both averages are lagging measures, so they help define the trend regime but should not be treated as precise short-term entry or stop levels.</p>
+<ol><li><strong>close_10_ema — short-term trend and recovery test</strong></li></ol>
+<p>The verified 10 EMA is <strong>$50,886.88</strong>, above the latest close. The supplied series shows this average falling rapidly. A sustained move back above it would be an early improvement in short-term price behavior, but a single close above it would be weaker evidence than holding above it and seeing the average flatten or turn higher.</p>
+<ol><li><strong>macd — trend momentum</strong></li></ol>
+<p>The verified MACD is <strong>−5,962.84</strong>, below its signal line at <strong>−5,227.05</strong>; the verified histogram is <strong>−735.785</strong>. This remains bearish momentum confirmation. A recovery in price alone is not enough to overturn that reading; traders could watch for MACD to improve and the histogram to narrow, while recognizing that these signals can lag fast moves.</p>
+<ol><li><strong>rsi — momentum stretch</strong></li></ol>
+<p>The verified RSI is <strong>25.9632</strong>, below the commonly watched 30 threshold. That is consistent with oversold momentum and leaves room for a relief bounce. It is not, by itself, a buy signal: in a strong downtrend RSI can remain oversold, and the broader trend indicators remain bearish.</p>
+<ol><li><strong>atr — volatility and risk sizing</strong></li></ol>
+<p>The verified ATR is <strong>$3,660.56</strong>. This is large relative to BTC-USD’s latest price and underscores the risk of using tight stops or sizing a position as if recent price swings were small. ATR is a volatility measure, not a directional signal. Any stop or position size should account for the possibility of substantial daily movement; ATR-based distances are reference points, not guaranteed protection.</p>
+<p>7–8. <strong>boll_ub and boll_lb — volatility envelope</strong> The verified upper and lower Bollinger Bands are <strong>$68,596.93</strong> and <strong>$43,743.16</strong>, respectively; the verified middle band is <strong>$56,170.04</strong>. BTC-USD’s latest close is below the middle band but above the lower band. That places price in the lower portion of the envelope, consistent with weakness, without showing a close below the lower band on Dec 8. Because bands can widen sharply in volatile markets and price can remain near an extreme during a trend, they are context—not standalone reversal signals.</p>
+<h3>Actionable, conditional observations</h3>
+<ul><li><strong>For a cautious long setup:</strong> RSI’s oversold reading and the rebound in closes since Dec 5 make a relief bounce plausible, but the bearish moving-average and MACD readings argue against assuming the trend has turned. A more convincing recovery would require BTC-USD to regain and hold the <strong>10 EMA at $50,886.88</strong>, with momentum improving; the <strong>Bollinger middle band at $56,170.04</strong> is a further reference point, not an assured target or resistance level.</li><li><strong>For trend-following risk control:</strong> Until BTC-USD improves relative to its falling short-term average and MACD, rallies may remain vulnerable to renewed selling. A break back below recent lows would be a warning that the rebound has failed, but the available data does not establish that those lows will hold as support.</li><li><strong>For position sizing and stops:</strong> The <strong>$3,660.56 ATR</strong> and recent high-volume decline call for conservative sizing and allowance for wide price swings. Stops placed too close to the market may be triggered by ordinary volatility; wider stops, in turn, require smaller position sizes to keep risk controlled.</li><li><strong>For confirmation rather than prediction:</strong> The evidence is mixed only in the short term: oversold RSI and several higher closes suggest a bounce, while price below all three moving averages, negative MACD, and a close below the Bollinger middle band show that the broader technical structure remains weak. The key question for BTC-USD is whether the rebound can develop into sustained improvement, not whether an oversold reading guarantees a bottom.</li></ul>
+<h3>Summary table</h3>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Area</th><th style="text-align:end">Verified reading for BTC-USD</th><th style="text-align:start">Interpretation</th><th style="text-align:start">Practical use</th></tr></thead><tbody><tr><td style="text-align:start">Latest close</td><td style="text-align:end"><strong>$47,489.96</strong> on Dec 8</td><td style="text-align:start">Rebound from the Dec 5 close, but trend reversal not established</td><td style="text-align:start">Track whether recovery holds and extends</td></tr><tr><td style="text-align:start">Moving averages</td><td style="text-align:end">10 EMA <strong>$50,886.88</strong>; 50 SMA <strong>$67,748.19</strong>; 200 SMA <strong>$70,411.55</strong></td><td style="text-align:start">Price is below all three; 50 SMA below 200 SMA</td><td style="text-align:start">Treat trend as bearish; watch for reclaim and stabilization</td></tr><tr><td style="text-align:start">MACD</td><td style="text-align:end"><strong>−5,962.84</strong>; signal <strong>−5,227.05</strong>; histogram <strong>−735.785</strong></td><td style="text-align:start">Bearish momentum persists</td><td style="text-align:start">Look for improvement before treating a bounce as confirmed</td></tr><tr><td style="text-align:start">RSI</td><td style="text-align:end"><strong>25.9632</strong></td><td style="text-align:start">Oversold momentum; not a standalone reversal signal</td><td style="text-align:start">Avoid interpreting oversold as an automatic buy</td></tr><tr><td style="text-align:start">Bollinger envelope</td><td style="text-align:end">Lower <strong>$43,743.16</strong>; middle <strong>$56,170.04</strong>; upper <strong>$68,596.93</strong></td><td style="text-align:start">Close is below middle, above lower band</td><td style="text-align:start">Use as volatility context, not as guaranteed support or target</td></tr><tr><td style="text-align:start">ATR</td><td style="text-align:end"><strong>$3,660.56</strong></td><td style="text-align:start">High absolute price-range risk</td><td style="text-align:start">Scale positions and stops to volatility</td></tr><tr><td style="text-align:start">Recent volume</td><td style="text-align:end">Dec 3 <strong>137,902,486,079</strong>; Dec 4 <strong>95,890,660,337</strong>; Dec 5 <strong>84,404,762,936</strong></td><td style="text-align:start">Exceptionally heavy reported trading during the sharp decline</td><td style="text-align:start">Signals intense activity, but does not prove selling is exhausted</td></tr><tr><td style="text-align:start">Overall assessment</td><td style="text-align:end">Bearish trend with a short-term bounce</td><td style="text-align:start">Countertrend recovery is possible; confirmation is lacking</td><td style="text-align:start">Favor conditional plans and disciplined risk management</td></tr></tbody></table></div></section><section class="section" id="news"><h2>News and macro</h2><h3>BTC-USD — Weekly macro and news report</h3>
+<p><strong>As of December 8, 2026 | Review period: December 1–8</strong></p>
+<h3>Executive view</h3>
+<p>The week’s backdrop for <strong>BTC-USD</strong> is mixed, with a <strong>cautious near-term bias</strong> rather than a clear directional signal. US equities rebounded ahead of the Fed decision, but the 10-year Treasury yield remains elevated at 5.01%, the yield curve has flattened, and VIX is above its November lows. Those conditions can constrain risk appetite even as equity prices recover.</p>
+<p>Crypto-specific headlines add cross-currents: some treasury companies are reportedly selling bitcoin to meet funding needs, while Strive reportedly bought 758 bitcoin. Meanwhile, quantum-security concerns are attracting attention, but the reported industry response—work on proposed post-quantum defenses—also points to active mitigation rather than an established near-term break in Bitcoin’s security.</p>
+<p>The available sources do <strong>not</strong> provide a verified current <strong>BTC-USD</strong> price, ETF-flow data, positioning, or technical levels. Treat reported drawdown figures and price thresholds in individual articles as claims to verify, not as a basis for precise entry levels.</p>
+<h3>What matters for BTC-USD</h3>
+<h4>1. Fed decision and rates: a potentially restrictive backdrop</h4>
+<p>Global coverage describes investors positioning ahead of a Fed decision. FRED data show the effective federal funds rate at <strong>3.88% in November</strong>, up from <strong>3.63% in August</strong>. The 10-year Treasury yield was <strong>5.01% on December 7</strong>, up from <strong>4.83% in early September</strong>. Higher yields can raise the opportunity cost of holding a non-yielding asset such as <strong>BTC-USD</strong> and weigh on risk appetite.</p>
+<p>Prediction-market odds need careful interpretation: Polymarket priced <strong>99%</strong> on <em>no Fed rate cuts in 2026</em>. That contract concerns cuts during the calendar year; it does <strong>not</strong> directly reveal the outcome of the upcoming meeting. The FRED series is monthly and lags current policy decisions, so neither source alone settles the immediate Fed outlook.</p>
+<p><strong>Trading implication:</strong> Watch the Fed statement, rate-path guidance, and the market reaction in Treasury yields. A rally in <strong>BTC-USD</strong> alongside falling yields would be more supportive than an equity bounce accompanied by rising yields.</p>
+<h4>2. Inflation and employment: inflation remains a watch item; labor data are steady</h4>
+<p>The latest CPI observation available in the retrieved FRED series is <strong>October 2026</strong>. The index rose from <strong>326.031 in December 2025 to 337.476 in October</strong>, a <strong>3.51% increase over that interval</strong>. That is not a year-over-year inflation calculation, but the index’s recent rises—including in September and October—underline why rate expectations remain sensitive to inflation data.</p>
+<p>The unemployment rate was <strong>4.0% in November</strong>, down from <strong>4.4% in December 2025</strong>. That is not an obvious signal of rapidly deteriorating labor conditions in the data provided. Polymarket’s reported <strong>2%</strong> probability of a US recession by end-2026 also indicates low market-implied recession risk, but it is a market price, not a guarantee.</p>
+<p><strong>Trading implication:</strong> Softer inflation or labor data could support lower-yield expectations and risk assets; renewed inflation pressure could do the opposite. Avoid treating a low recession probability as protection against a sharp <strong>BTC-USD</strong> selloff.</p>
+<h4>3. Risk appetite: equities rebounded, but volatility remains elevated</h4>
+<p>News coverage reports US stocks advancing ahead of the Fed decision and a December 8 rebound in major indexes. However, the VIX closed at <strong>23.26 on December 7</strong>, up from <strong>19.92 on November 9</strong> and above its early-December readings of roughly 18–19. The recent volatility pulse suggests that equity strength has not fully removed broader market uncertainty.</p>
+<p><strong>Trading implication:</strong> A sustained decline in VIX alongside stable or falling Treasury yields would improve the macro setup for <strong>BTC-USD</strong>. If volatility rises again, be alert for correlation-driven selling even without a new Bitcoin-specific catalyst.</p>
+<h4>4. Crypto-specific news: treasury flows and quantum concerns</h4>
+<ul><li><strong>Corporate holdings are sending mixed signals.</strong> Yahoo Finance reports that Strive became the second-largest bitcoin holder after purchasing <strong>758 BTC</strong>, while other coverage says some bitcoin treasury companies are selling holdings to repay debt or fund data centers. These reports imply divergent corporate demand and potential episodic supply, not a uniformly supportive “treasury accumulation” trend.</li><li><strong>Quantum-security concerns are a developing narrative.</strong> Coverage says Bitcoin developers may draft post-quantum security proposals by January 2027, with prominent industry participants reportedly backing work on defenses. Other headlines cite concerns about possible cryptographic risk. The news does not establish an imminent capability to compromise Bitcoin; it does identify a longer-horizon confidence and development issue worth monitoring.</li><li><strong>Relative performance may be a concern.</strong> One report says <strong>BTC-USD</strong> is lagging smaller crypto rivals. Without comparative price data or flow figures in the available sources, the scale and persistence of that underperformance cannot be confirmed.</li></ul>
+<p><strong>Trading implication:</strong> Distinguish headlines about proposed security work from evidence of an exploit. For near-term positioning, the more actionable crypto-specific signal would be verified net buying or selling by large holders; the retrieved headlines alone are insufficient to establish aggregate flows.</p>
+<h3>Practical approach</h3>
+<ul><li><strong>Stay event-aware into the Fed decision.</strong> Use the reaction in yields and volatility—not just the rate announcement—as confirmation for a directional view in <strong>BTC-USD</strong>.</li><li><strong>Avoid inferring support or resistance from the news feed.</strong> No verified spot price or technical series was supplied. Establish levels from a live chart before placing stops, limits, or breakout orders.</li><li><strong>Treat corporate treasury headlines as two-sided.</strong> Strive’s reported purchase is supportive at the margin, while reported sales by other firms could add supply. Confirm transactions and broader flows before extrapolating.</li><li><strong>Keep quantum risk on the monitoring list, not as a near-term base-case trigger.</strong> Track actual developer proposals and implementation progress; headlines about future vulnerability are not evidence of an immediate compromise.</li><li><strong>Size for volatility.</strong> With VIX at 23.26 and the Fed event ahead, consider smaller exposure or predefined invalidation levels rather than assuming the equity rebound will carry over to <strong>BTC-USD</strong>.</li></ul>
+<h4>Evidence and limitations</h4>
+<p>This report uses the supplied news headlines, FRED indicators, and Polymarket market prices. Several crypto stories are headline-level reports rather than independently verified transaction or technical data. The available material does not establish current <strong>BTC-USD</strong> spot price, ETF flows, exchange balances, funding rates, or on-chain positioning. FRED observations also lag: the latest CPI observation is October, unemployment is November, and the effective funds-rate series is monthly through November.</p>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Key point</th><th style="text-align:start">Evidence available</th><th style="text-align:start">Read-through for BTC-USD</th></tr></thead><tbody><tr><td style="text-align:start">Fed and rates</td><td style="text-align:start">Effective funds rate <strong>3.88%</strong> in November; 10-year yield <strong>5.01%</strong> on Dec. 7</td><td style="text-align:start">Elevated yields may pressure risk appetite; watch the post-Fed move in yields</td></tr><tr><td style="text-align:start">Inflation</td><td style="text-align:start">CPI index <strong>337.476</strong> in October, up <strong>3.51%</strong> from Dec. 2025</td><td style="text-align:start">Inflation remains relevant to rate expectations; this change is not a year-over-year rate</td></tr><tr><td style="text-align:start">Labor and recession pricing</td><td style="text-align:start">Unemployment <strong>4.0%</strong> in November; Polymarket US recession odds <strong>2%</strong></td><td style="text-align:start">Data and market pricing do not point to imminent recession, but do not rule out asset volatility</td></tr><tr><td style="text-align:start">Broader risk appetite</td><td style="text-align:start">VIX <strong>23.26</strong> on Dec. 7; equities reported higher ahead of Fed</td><td style="text-align:start">Equity rebound is constructive but volatility remains a caution</td></tr><tr><td style="text-align:start">Corporate bitcoin flows</td><td style="text-align:start">Strive reportedly bought <strong>758 BTC</strong>; other treasury firms reportedly sold holdings</td><td style="text-align:start">Conflicting corporate flows; headlines do not establish net aggregate demand</td></tr><tr><td style="text-align:start">Quantum-security narrative</td><td style="text-align:start">Industry proposals reportedly expected by Jan. 2027</td><td style="text-align:start">Longer-term risk to monitor; no imminent compromise established by the sources</td></tr><tr><td style="text-align:start">Data gap</td><td style="text-align:start">No verified spot price, ETF flows, or technical levels supplied</td><td style="text-align:start">Do not derive precise trade levels from this report alone</td></tr></tbody></table></div></section><section class="section" id="sentiment"><h2>Sentiment</h2><p><strong>Overall Sentiment:</strong> <strong>Bearish</strong> (Score: 3.2/10) <strong>Confidence:</strong> Low</p>
+<h3>BTC-USD sentiment report (2026-12-01 to 2026-12-08)</h3>
+<h4>1. Source-by-source evidence</h4>
+<p><strong>Yahoo Finance/news (19 listed headlines; mixed in form, skew negative).</strong> The news flow highlights significant downside context: one article describes BTC-USD as having closed 65% below its peak; another says Bitcoin is trailing smaller crypto rivals. Reports of treasury companies selling Bitcoin to repay debt and fund data centers, Strategy being more than $20 billion underwater, and a sell-off associated with roughly $2 billion in crypto liquidations all reinforce selling-pressure and market-stress narratives. Headlines also describe crypto and Truth Social bets as costing President Trump $3 billion, though that is an individual portfolio report and not direct evidence of BTC-USD flows. Security concerns are prominent: quantum/AI threats feature in multiple headlines, including an NSA advisory, warnings about cryptographic vulnerability, and debate over whether the issue is an imminent danger or a longer-term risk. The counterweight is a report that Strive bought 758 BTC and became the second-largest Bitcoin holder, alongside coverage of major firms backing Bitcoin quantum-defense work and developers expected to draft proposals by January 2027. These are constructive accumulation and remediation signals, but do not erase the stronger near-term sell-off and risk framing. Two broad-market headlines focus on the Fed and equity/AI trade; they suggest macro uncertainty but do not establish a specific BTC-USD price effect. The supplied list contains 19 headlines, but several are videos or broad-market items, so they are not 19 independent, equally informative BTC signals.</p>
+<p><strong>StockTwits (unavailable).</strong> The feed returned an HTTPError, not a zero-message sample. There are no message counts, user tags, or bullish/bearish ratios to assess retail positioning.</p>
+<p><strong>Reddit (unavailable).</strong> Fetch failed for r/Bitcoin, r/CryptoCurrency, and r/CryptoMarkets. This is not evidence that discussion was absent; no post content or community stance can be evaluated.</p>
+<h4>2. Cross-source alignment and divergence</h4>
+<p>Only news evidence is available, and it contains internal divergence: near-term downside and fragility (deep drawdown, relative underperformance, treasury selling, underwater holdings, liquidations, and security anxiety) sits alongside institutional/industry accumulation and organized work on defenses. Since both social sources failed, there is no basis to claim retail sentiment confirms or contradicts the news flow. On balance the available news points bearish, particularly on current market conditions, while the prospective defense and accumulation items moderate rather than reverse that assessment.</p>
+<h4>3. Dominant narrative themes</h4>
+<p>The dominant theme is a stressed BTC-USD market grappling with a sharp drawdown and questions about the durability of treasury-company demand. Several items also foreground quantum and AI-related cryptographic risk. This is accompanied by an emerging response narrative: industry participants are organizing security work, with proposals expected by January 2027, and at least one large holder reportedly added to holdings. The material distinguishes a debated, longer-horizon security challenge from the observed sell-off and liquidations; headlines alone do not quantify either the probability/timing of a cryptographic threat or its market impact.</p>
+<h4>4. Catalysts and risks surfaced by the data</h4>
+<p><strong>Potential catalysts/support:</strong> Strive's reported 758-BTC purchase; support from BlackRock, Coinbase, and Strategy for quantum-defense efforts; expected developer proposals by January 2027; possible reassurance from proposed lighter quantum-resistant signatures. These are reported actions or plans, not proof of net market demand or completed protocol changes.</p>
+<p><strong>Risks/pressure points:</strong> The reported 65% drawdown, BTC-USD lagging smaller crypto rivals, treasury firms selling to meet debt/funding needs, Strategy's reported large unrealized loss, and the cited liquidation episode. Quantum/AI security headlines could sustain uncertainty even as defenses are discussed. The Fed decision and risk appetite are mentioned in broad-market coverage, but the supplied evidence does not specify their eventual outcome or a measured BTC-USD response.</p>
+<p>This is a reading of the supplied historical sentiment evidence, not a price forecast or trade recommendation. Missing social feeds materially limit breadth and confidence; sentiment is not predictive and should be weighed alongside separate market, technical, and fundamental evidence.</p>
+<h4>5. Key sentiment signals</h4>
+<div class="table-wrap"><table><thead><tr><th style="text-align:start">Signal</th><th style="text-align:start">Direction</th><th style="text-align:start">Source</th><th style="text-align:start">Supporting evidence</th></tr></thead><tbody><tr><td style="text-align:start">Sharp drawdown / market stress</td><td style="text-align:start">Bearish</td><td style="text-align:start">Yahoo Finance/news</td><td style="text-align:start">Headline says BTC-USD closed 65% below its peak; sell-off coverage also cites about $2B in crypto liquidations.</td></tr><tr><td style="text-align:start">Relative performance</td><td style="text-align:start">Bearish</td><td style="text-align:start">Yahoo Finance/news</td><td style="text-align:start">Headline says Bitcoin is trailing smaller crypto rivals.</td></tr><tr><td style="text-align:start">Treasury-company selling and balance-sheet strain</td><td style="text-align:start">Bearish</td><td style="text-align:start">Yahoo Finance/news</td><td style="text-align:start">Reports describe BTC sales for debt repayment/data-center funding and Strategy more than $20B underwater.</td></tr><tr><td style="text-align:start">Quantum/AI security uncertainty</td><td style="text-align:start">Bearish risk, with mitigation</td><td style="text-align:start">Yahoo Finance/news</td><td style="text-align:start">Multiple headlines focus on cryptographic vulnerability; industry support and proposals expected by January 2027 provide a countervailing response narrative.</td></tr><tr><td style="text-align:start">Accumulation by a major holder</td><td style="text-align:start">Bullish counter-signal</td><td style="text-align:start">Yahoo Finance/news</td><td style="text-align:start">Strive reportedly purchased 758 BTC and became the second-largest Bitcoin holder.</td></tr><tr><td style="text-align:start">Retail/community sentiment</td><td style="text-align:start">Unknown</td><td style="text-align:start">StockTwits and Reddit</td><td style="text-align:start">StockTwits returned HTTPError; the three Reddit subreddit fetches failed, leaving no usable posts or counts.</td></tr></tbody></table></div></section>
+  <footer>
+    <p>Desk rendering of the daily research notes. Figures and levels follow the source reports.</p>
+    
+  </footer>
+</div>
+</body>
+</html>
